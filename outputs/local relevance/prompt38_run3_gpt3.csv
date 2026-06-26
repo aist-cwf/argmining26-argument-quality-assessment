@@ -1,0 +1,927 @@
+id,issue,stance,prompt_version,run_id,llm_response
+arg132199,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that India has the potential to lead the world. The premise about the high number of Indian scientists in NASA and the potential benefits if they were to join ISRO directly contributes to the idea of increasing India's status and value. Additionally, the discussion about brain drain, lack of industrial development, and suitable working environments in India further strengthens the argument by highlighting the need to improve the industrial sector to leverage the talents of Indian professionals. Overall, the premises are logically connected and relevant to the conclusion, making the argument highly persuasive."
+arg219206,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 3
+
+Reason: The argument provides several relevant premises that directly support the conclusion that banning plastic water bottles would be bad for the economy. The premises include the significant amount of money Americans spend on bottled water, the economic impact of the plastics and advertising industries related to bottled water, the emergence of compostable water bottles as an alternative, and the safety record and traceability of bottled water compared to municipal water. All these premises contribute to the argument's main claim and are logically connected to the conclusion, making the argument highly relevant."
+12580,evolution-vs-creation,creation,prompt38,3,"Final score: 1
+
+Reason: The argument mainly consists of rhetorical questions and statements that do not directly support the conclusion that creation is more plausible than evolution. The questions about animals acquiring traits, species characteristics changing randomly, and the mention of insects are not logically connected to the stance of creationism. The argument lacks clear premises that logically lead to the conclusion, making it low in local relevance for supporting the stance of creationism in the evolution-vs-creation debate."
+arg54267,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear description of the author's personal experience with physical education, highlighting the lack of physical activity and meaningful engagement in PE classes. This premise directly supports the conclusion that physical education does nothing for children's health and lifestyle. Additionally, the argument suggests that health classes could be a more effective alternative, further reinforcing the stance against mandatory physical education. Overall, the premises are logically connected and contribute significantly to the rejection of mandatory PE, making the argument highly relevant."
+arg219225,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that banning plastic bottled water would be a mistake for the economy. The premises highlight the economic impact of the industry, the recycling rates of plastic bottles, and the contribution to the economy during a recession. These premises are logically connected and contribute significantly to the overall argument."
+arg126378,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that India has the potential to lead the world. The statements about the Indian economy's growth, demographic dividend, resilience to global crises, and projections of being the fastest-growing economy by 2018 all contribute to the main claim. Each premise logically connects to the conclusion, making the argument highly relevant in the context of the debate forum."
+80854,evolution-vs-creation,evolution,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant information about the beginning of life through evolution, the conditions on Earth, and the progression of life forms. However, the connection between these premises and the conclusion that evolution is the beginning of life is not as direct and clear. Some premises are somewhat relevant but incomplete, making the argument medium in terms of local relevance."
+800,evolution-vs-creation,evolution,prompt38,3,"Final score: 3
+
+Reason: The argument presents multiple pieces of evidence that directly support the conclusion that evolution is a valid scientific theory. The mention of genes, fossil records, carbon dating, geological data, and virus studies all contribute to the acceptance of evolution. Additionally, the specific example of viruses evolving quickly and being observable by humans provides a strong and relevant analogy. Overall, the premises are logically connected and directly support the conclusion, making the argument highly relevant."
+arg126375,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument presented does not directly address the issue of India's potential to lead the world. Instead, it focuses on internal challenges and shortcomings within India, such as illiteracy, caste issues, and lack of confidence. While these points may be relevant to India's overall development, they do not directly support the conclusion that India cannot lead the world. As a result, the argument lacks local relevance in the context of the debate forum."
+arg251309,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant premises such as the ineffectiveness of school uniforms in reducing bullying and the infringement upon students' rights to express individuality. However, the connection between these premises and the conclusion that school uniforms are a bad idea could be more explicit. Additionally, the argument could benefit from more specific examples or data to strengthen the logical link between the premises and the stance. Overall, the relevance of the premises is moderate, leading to a medium score."
+arg35718,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear causal link between having a lousy father and potential negative impacts on the individual, directly supporting the conclusion that being fatherless is preferable. The personal example given adds weight to the argument, making it highly relevant in the context of the debate forum."
+arg33261,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the importance of upholding the law regardless of personal relationships and the potential consequences of harboring a murderer. However, the connection between these premises and the conclusion that the spouse should be turned in is not as direct or strong as it could be, making the overall relevance medium."
+arg470033,tv-is-better-than-books,tv,prompt38,3,"Final score: 2
+
+Reason: The premises provided are somewhat relevant as they address the benefits of watching TV over reading books, such as better understanding through visuals and the higher retention rate when listening and watching. However, the argument also includes a point about watching TV in moderation to avoid harm, which is somewhat less directly related to the main conclusion. The premises do support the stance that TV is better than books, but the connection could be stronger."
+arg219204,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple relevant premises that directly support the conclusion that the consumption of water bottles should only be allowed in emergencies. The premises highlight the negative environmental impact of plastic bottles, the lack of recycling, the potential health risks, and the availability of alternative water sources. Each premise contributes to the overall argument and strengthens the stance taken."
+46238,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 3
+
+Reason: The argument directly links the issue of gay marriage bans to the influence of religious beliefs, emphasizing the importance of secular laws for unity in a diverse society. The mention of Leviticus 20:13 serves as an example of the religious influence on laws, reinforcing the argument against favoring one religion over another. The argument effectively presents the relevance of secularism in shaping laws and promoting freedom, making it a high-quality argument in terms of local relevance."
+arg660921,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear and logically connected premises that directly support the conclusion that school uniforms are a good idea. The points raised are somewhat related to the benefits of school uniforms, such as promoting discipline and school identity, but they are presented in a vague and disconnected manner. The argument also includes irrelevant points like mentioning punishments for not wearing the uniform. Overall, the premises are largely irrelevant, making the argument weak in terms of local relevance."
+390,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 3
+Reason: The argument provides multiple premises that directly support the conclusion that Firefox is a better browser than Internet Explorer. The mention of features like remembering passwords and the ability to personalize the browser with add-ons are highly relevant as they contribute to the overall user experience and functionality. Additionally, the argument includes specific examples of add-ons that enhance the browsing experience, which further solidifies the case for Firefox being a superior browser. Overall, the premises are logically connected to the conclusion, making the argument highly relevant."
+arg145468,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong premises that directly support the conclusion that India cannot lead the world. The mention of other countries being more progressive or powerful than India is not directly tied to India's ability to lead globally. The argument also focuses more on technology rather than geopolitical or economic factors that would impact India's global leadership potential. Overall, the relevance of the premises to the conclusion is low."
+28068,evolution-vs-creation,creation,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear and logical progression from discussing the evidence for evolution versus creation to the idea that creation cannot be ruled out and therefore is the best theory. The premises directly support the conclusion by addressing the lack of complete evidence for evolution and the possibility of creation. Each premise contributes to the overall argument, making it highly relevant."
+76796,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 2
+
+Reason: The argument presents multiple premises that are somewhat relevant but incomplete or indirect in supporting the conclusion. The strongest premise is the tense relations with China, which directly links to India's inability to lead the world. However, the other premises provide context rather than direct limitations, resulting in a medium level of relevance."
+arg107456,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that physical education should be mandatory in schools. The premises highlight the benefits of physical education in terms of muscle development, strength, prevention of obesity, and reducing the risk of heart attacks, all of which logically lead to the conclusion that physical education is important. The premises are directly relevant and logically connected, making the argument highly relevant."
+39342,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear premises that directly support the conclusion that ""porn is wrong."" The only somewhat relevant point made is about the negative impact of porn on wasting time and energy, which could contribute to the stance that porn is wrong. However, the argument is mostly focused on personal feelings of guilt and societal reasons for the continued existence of porn, which do not strongly support the main claim. Therefore, the argument is deemed to have low local relevance."
+76758,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 2
+
+Reason: The argument presents the idea that allowing gay marriage is the right thing to do because love is important, individuals should be respected, and they have done nothing wrong. These premises, while emotionally charged, are somewhat relevant to supporting the conclusion that gay marriage should be allowed. However, the argument lacks a strong, direct connection between the premises and the conclusion, making it incomplete and somewhat vague in its support."
+13275,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 3
+
+Reason: The argument presents multiple examples (premises) that directly support the conclusion that the government does have the right to tell a woman what she can do with her body. Each example provided (e.g., illegal prostitution, illicit drugs, murder) demonstrates instances where the government already regulates what individuals can do with their bodies. This clear and direct connection between the premises and the conclusion makes the argument highly relevant."
+73625,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 3
+
+Reason: The argument directly addresses the main question of whether gay marriages harm anyone or have negative consequences. The premises provided support the conclusion that allowing gay marriage is right by highlighting that it does not negatively impact others and that love should be allowed to flourish regardless of gender. The argument flows logically and each premise contributes directly to the overall stance."
+arg238471,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 2
+
+Reason: The argument provides reasons such as the gap between rich and poor, concerns about brand and quantity of clothes, feelings of inferiority, cost efficiency of school uniforms, and the sense of kinship and belonging. These reasons are somewhat relevant but lack strong logical connections to the conclusion that school uniforms are bad. The premises do not directly support the stance that school uniforms are a bad idea, making the argument have medium relevance."
+arg132483,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 1
+
+Reason: The argument provided is largely irrelevant to the issue of whether India has the potential to lead the world. The argument focuses on language skills and superiority, which do not directly contribute to the discussion about India's global leadership capabilities. The use of derogatory language and personal attacks further detract from the relevance of the argument."
+arg230691,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 2
+
+Reason: The argument provided supports the conclusion that physical education should be mandatory in schools by highlighting the negative consequences of the lack of physical education in a specific school setting. The premise that many students are out of shape and have developed bad habits due to the absence of physical education directly supports the conclusion. However, the specific example of sports athletes struggling with conditioning and only accomplishing 3 push-ups, while illustrative, is less directly relevant to the overall argument. Therefore, the argument is deemed to have medium relevance."
+arg33069,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 3
+
+Reason: The argument directly links human nature to personal pursuit and contrasts it with the concept of advancing the common good, providing a logical basis for the conclusion. The examples of Americans getting ""screwed"" by politicians who prioritize personal pursuit further strengthen the argument's relevance. The statement that it is easier to get most people to endeavor personal pursuit than advancing the common good serves as additional support. Overall, the premises are directly relevant and logically connected to the conclusion, making the argument highly relevant."
+arg33143,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 2
+
+Reason: The argument includes relevant premises such as the importance of helping family members in need over strangers, which directly supports the conclusion that personal pursuit should come before advancing the common good. However, the inclusion of the opposing view that family should come first could be seen as somewhat relevant but weak in supporting the stance of personal pursuit. The argument lacks a strong, dominant premise that directly and logically connects all aspects, leading to a medium relevance score."
+arg168778,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 2
+
+Reason: The argument presented provides some relevant points about the relationship between Farquhar and Raffles, highlighting Farquhar's role as an assistant and the authority Raffles had over Singapore. However, the argument also includes irrelevant information about the names of institutions, which does not directly contribute to the conclusion that Raffles should be honored as the rightful founder of Singapore. The relevance of the premises is somewhat incomplete and indirect, leading to a medium score for Local Relevance."
+arg35748,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 3
+Reason: The argument provides a clear causal link between having a lousy father and the negative impact it can have on a child's development. The premises directly support the conclusion that it is better to be fatherless than to have a lousy father, with the dominant premise establishing a strong connection between the father's behavior and the child's outcomes. The argument is logically structured and the premises are highly relevant to the conclusion."
+arg219233,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that plastic water bottles should only be used in emergency situations by providing reasons such as the pollution caused by plastic bottles, the fact that the water in them is just filtered tap water, and the example of a situation like Katrina where access to tap water was unavailable. These premises all logically connect to the conclusion that plastic water bottles should only be used in emergencies, making the argument highly relevant."
+arg345997,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 1
+
+Reason: The argument lacks strong, directly relevant premises that logically support the conclusion. The statements about people needing exercise and girls standing around in physical education class are somewhat related but are not directly connected to the main claim that physical education should be mandatory in schools. The argument also includes irrelevant points about gender and socializing, which do not contribute to the central claim. Overall, the premises are largely irrelevant, disconnected, and do not provide strong support for the conclusion."
+30319,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 1
+
+Reason: The argument lacks strong, directly relevant premises to support the conclusion that taking an unborn child's life is wrong. The statistics provided about rape and pregnancy are not directly related to the moral stance on abortion. The suggestion of adoption as an alternative is also not directly linked to the premise of not taking an unborn child's life. The argument relies more on emotional appeal and personal opinions rather than strong, logically connected premises."
+arg35706,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear and direct causal link between having a lousy father and the negative impact it can have on a child's behavior and development. The premise that having a lousy father sets bad examples and can lead to negative outcomes for the child directly supports the conclusion that being fatherless is better. Additionally, the argument emphasizes the importance of independence and support from others, further reinforcing the stance that being fatherless is preferable. Overall, the premises are logically connected and contribute to the acceptance of the conclusion, making the argument highly relevant."
+arg35584,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+
+Reason: While the argument presents the importance of having a father figure in a child's life, the main premise that directly supports the conclusion is the statement, ""Kids in school will ask about your dad and you have nothing to say."" This premise highlights the social and emotional impact of not having a father, contributing to the argument that it is better to have a lousy father than to be fatherless. Other statements in the argument, such as personal experiences and legal status, although emotionally charged, do not provide as direct support for the conclusion. Therefore, the relevance of the premises is moderate, leading to a score of 2 for Local Relevance."
+42624,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument presented relies on a flawed premise that equates ethical actions with actions that benefit society as a whole. This premise is not directly relevant to the conclusion that allowing gay marriage is wrong. The argument then goes on to make a statement about extinction due to lack of reproduction, which is a weak and irrelevant point as it oversimplifies the complexities of human reproduction and society. The comparison to killing someone is also a rhetorical distraction and does not contribute to a logical argument against gay marriage. Overall, the premises presented are largely irrelevant, disconnected, and rely on flawed reasoning."
+arg35676,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+
+Reason: The argument presents the importance of having a father, whether good or lousy, in one's life, particularly for boys. While the argument is focused on the value of having a father, it does not directly address the comparison between having a lousy father and being fatherless, which is the main issue at hand. The relevance of the premises is somewhat indirect to the conclusion, making the argument moderately relevant."
+73596,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 2
+
+Reason: The argument presents multiple premises that are somewhat relevant to the conclusion that porn does not lead to addiction. The mention of watching porn to spice things up in the bedroom and the acknowledgment of fantasy vs. reality contribute to the acceptance of the conclusion. However, the argument also includes irrelevant statements like personal habits and relationship details, which weaken the overall relevance of the argument."
+578317615,evolution-vs-creation,evolution,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear logical progression from the limited understanding of early man to the current scientific knowledge of evolution. Each premise directly contributes to supporting the conclusion that creationism is holding humanity back, and the call for accepting facts and letting religion fade away. The relevance of each premise is high as they all build upon each other to make a strong case for the stance in favor of evolution."
+arg168795,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear and logical progression from discussing the roles of Farquhar and Raffles in the founding of Singapore to questioning the criteria for determining the founder. The comparison to a construction site scenario adds a relevant analogy to support the idea that the supervisor (Raffles) should be considered the founder over the contractor (Farquhar). Additionally, the argument addresses the circumstances under which Raffles left Singapore, further reinforcing the stance that he should be honored as the rightful founder. Overall, the premises are directly related to the conclusion and provide strong support for the stance that Raffles, not Farquhar, should be recognized as the founder of Singapore."
+12380,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 2
+
+Reason: The premises provided in the argument are somewhat relevant but incomplete. The issues raised about Firefox's performance compared to other browsers are related to the local relevance of the argument, but they do not fully support the conclusion that ""Firefox is an animal."" The argument lacks a strong, direct link between the issues mentioned and the stance taken."
+arg35632,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant points about the negative impact of having a lousy father, such as how it can influence behavior and relationships. However, the connection between these points and the conclusion that it is better to be fatherless is not as direct or strong. Additionally, the argument contains some emotional and rhetorical elements that do not contribute significantly to the logical flow of the reasoning. Overall, the premises are somewhat relevant but incomplete or not strongly linked to the conclusion, leading to a medium relevance score."
+477,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 2
+
+Reason: The argument presents multiple premises that are somewhat relevant to the conclusion that Firefox is superior to Internet Explorer. The mention of the design, customization options, and frequency of browser usage all contribute to the stance. However, the argument also includes some irrelevant or emotional statements, such as the comment on the ugliness of Internet Explorer's UI, which detracts from the overall relevance. Therefore, the argument falls into the medium relevance category."
+arg116888,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple relevant premises that directly support the conclusion that India has the potential to lead the world. The examples of managing diverse states, technological advancements, economic status, and historical contributions all contribute to the overall assertion that India is capable of global leadership. The premises are logically connected and reinforce the stance effectively."
+37929,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that the decision on abortion should be left to women by emphasizing the emotional and thoughtful process involved in making such a difficult choice. The premise that women undergo significant reflection and prayer before deciding on abortion contributes directly to the stance of supporting pro-choice. The argument also highlights the lack of understanding from pro-life individuals, reinforcing the idea that women should have autonomy over their reproductive rights. Overall, the premises are logically connected and relevant to the conclusion, making the argument highly effective in a debate forum."
+arg234411,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear and direct connection between the financial status of students, the potential resentment and gap caused by differences in clothing, and the importance of school uniforms in creating equal status among students. Each premise contributes directly to the conclusion that school uniforms are essential, making the argument highly relevant."
+arg198376,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 2
+Reason: The argument presents the idea that having a school uniform eliminates the problem of students spending time deciding what to wear and reduces envy among students. While the premise about saving time and creating uniformity can be seen as somewhat relevant, the argument lacks strong logical connections between the premises and the conclusion that school uniforms are a good idea. The focus on personal experience and emotions detracts from the overall coherence of the argument, leading to a medium relevance score."
+arg35635,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+
+Reason: The argument presents multiple premises that are somewhat relevant to the conclusion that having a lousy father is better than being fatherless. The idea that having a role model is important and that observing a father's behavior can shape one's own aspirations are reasonably connected to the conclusion. However, the argument lacks a strong, direct link between the premises and the conclusion. The reasoning is somewhat vague and does not provide a clear causal connection between having a lousy father and the benefits it might bring. Therefore, the argument falls into the medium relevance category."
+arg33135,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 1
+Reason: The argument lacks clear and direct premises that directly support the conclusion that advancing the common good is better than personal pursuit. The points made about helping others and leaving a legacy are somewhat related but are vague and not strongly linked to the main claim. The argument is largely irrelevant and disconnected, focusing more on general concepts rather than specific reasons supporting the stance."
+405,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple relevant premises that directly support the conclusion that Firefox is superior to Internet Explorer. The author's personal experience with Firefox, the comparison of configurations, tabs, and extensions, as well as the mention of Internet Explorer's shortcomings all contribute to the acceptance of the conclusion. The argument is logically structured and each premise adds to the overall support for the stance."
+arg335564,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 3
+
+Reason: The argument provides several premises that directly support the conclusion that parents should not use spanking as a discipline method. These premises include the emotional and physical harm caused by hitting children, the lack of actual learning when children are just scared of being hit, and the importance of teaching respect through means other than fear. All these points contribute directly to the rejection of using spanking as a disciplinary tool, making the argument highly relevant."
+12430,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument presented does not provide any relevant premises that directly support the conclusion that allowing gay marriage is wrong. The statements made about homosexuality being unnatural and historical acceptance do not logically connect to the stance taken. Therefore, the argument lacks local relevance."
+arg245105,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong premises that directly support the conclusion that physical education should not be mandatory in schools. The statements made by the author focus more on personal beliefs and opinions rather than providing solid reasoning against the mandatory P.E. requirement. The argument does not effectively address the issue at hand, resulting in low local relevance."
+arg35622,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 2
+
+Reason: The argument presents multiple premises that are somewhat relevant but incomplete or indirect in supporting the conclusion. The strongest premise is the tense relations with China, which directly links to India's inability to lead. However, the other premises provide context rather than direct limitations, making the argument somewhat relevant but not fully convincing."
+arg35650,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+Reason: The argument presents some relevant points such as knowing who your father is and using that as motivation to be a better father yourself. However, the argument lacks strong logical connections between the premises and the conclusion. The idea that having a lousy father can motivate someone to be a better father is somewhat relevant but not strongly linked to the overall conclusion that it is better to have a lousy father than no father. Therefore, the argument falls into the medium relevance category."
+12431,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 3
+
+Reason: The argument provided directly supports the conclusion that allowing gay marriage is wrong by explaining the need to distinguish between man/woman relationships and same-sex relationships in the context of law. The premise provided is highly relevant as it offers a logical reason for the stance taken."
+arg199159,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 2
+
+Reason: The argument includes premises that discuss the negative impact of school uniforms on high school students, such as creating troubles in student-teacher relations and limiting freedom for older students. These premises are somewhat relevant to the conclusion that school uniforms are a bad idea. However, the connection between these premises and the conclusion could be strengthened with more specific examples or evidence. Overall, the argument has medium relevance as the premises are related to the conclusion but lack depth in their support."
+arg33129,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that advancing the common good is more beneficial than personal pursuits. The idea that helping others ultimately helps oneself, the notion that a world focused solely on personal pursuits would be detrimental, and the belief that we all depend on each other for help are all directly relevant and logically connected to the conclusion. The argument flows smoothly and the premises build a strong case for prioritizing the common good over individual pursuits."
+794,evolution-vs-creation,evolution,prompt38,3,"Final score: 3
+
+Reason: The argument presents multiple premises that directly support the conclusion that evolution is observable, such as the example of fruit flies, mutations, natural selection, and speciation. These premises logically build upon each other to provide strong evidence for the stance supporting evolution."
+arg33162,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that advancing the common good is necessary by emphasizing the importance of considering the well-being of all individuals on the planet. The premise that choosing personal gain over advancing the common good is selfish is a strong and direct support for the stance taken. The argument effectively conveys the idea that individual actions impact the collective, making it highly relevant in the context of the debate forum."
+arg33284,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 2
+
+Reason: The argument presents multiple premises that are somewhat relevant to the conclusion that one should turn in their spouse if they committed murder. The main premise that directly supports the conclusion is the scenario where the spouse kills a random stranger, leading to the fear that they might also harm the person making the decision. Other premises, such as considering the relationship with the victim and the fear of retaliation, add some relevance but are not as strong or direct. Overall, the argument provides some relevant points but lacks a strong, direct connection between all premises and the conclusion."
+arg219254,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 3
+
+Reason: The argument directly compares the cost of bottled water to tap water, providing a clear reason for why paying for bottled water is unnecessary. This premise is highly relevant to the conclusion that plastic water bottles should be banned for emergencies only."
+arg33082,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that advancing the common good is preferred by emphasizing the importance of community involvement and support. The author's focus on making society better and safer by helping others and teaching them self-belief aligns well with the stance of advancing the common good. Each premise contributes to the idea that individual efforts towards the common good are valuable, making the argument highly relevant."
+arg35726,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+Reason: The argument presents multiple premises that are somewhat relevant to the conclusion that having a lousy father is better than being fatherless. The idea that growing up without a father can leave an emotional void and that having a lousy father can push one to strive for better are moderately relevant. However, the connection between having a lousy father and being responsible faster is not clearly established, and the personal anecdote at the end adds more emotional weight than logical support. Overall, the argument's premises are somewhat related but incomplete, making it a medium relevance score."
+2137504198,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 3
+
+Reason: The argument provides two main premises that directly support the conclusion that porn is wrong. The first premise connects the degradation of morality and the negative impact on how women are treated in society to the overall argument against porn. The second premise links the consumption of porn to crimes such as murders, rape, and sexual abuse. Both premises are highly relevant as they contribute significantly to the acceptance of the conclusion that porn is wrong."
+arg260216,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 2
+
+Reason: The argument presents several relevant premises such as India's potential based on historical achievements, development rate, and scientific contributions. However, these premises do not directly address the issue of India's ability to lead the world. The argument lacks a clear connection between the presented premises and the conclusion that India has the potential to lead the world, making the relevance somewhat indirect and incomplete."
+arg33119,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points about how looking out for the common good can lead to positive outcomes for both individuals and society. However, the connection between prioritizing the common good over personal pursuits and the ""what goes around comes around"" concept is somewhat vague and could be further elaborated on. Overall, the argument's premises are somewhat relevant but not fully developed, leading to a medium relevance score."
+arg561672,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly support the conclusion that school uniforms are a good idea. The first premise about making everyone equal is relevant to the topic of school uniforms but does not strongly support the stance that school uniforms are a good idea. The second premise about saving time getting ready with uniforms is more of a practical consideration rather than a strong argument for the benefits of school uniforms. Overall, the premises are largely irrelevant or disconnected from the conclusion, leading to a low relevance score of 1."
+arg246334,christianity-or-atheism,atheism,prompt38,3,"Final score: 3
+
+Reason: The premises provided directly support the conclusion that atheism is a clearer concept compared to Christianity. The argument explains the lack of solidarity within Christianity and the subjective interpretation of beliefs among its followers, while highlighting the scientific nature of atheism. These premises are logically connected and contribute significantly to the overall argument, making it highly relevant."
+arg35705,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 3
+Reason: The argument presents a clear conclusion that it is better to be fatherless than to have a lousy father. The premises provided directly support this conclusion by explaining how having a lousy father would not provide a positive role model or teach valuable lessons. The argument flows logically, with the dominant premise being the importance of having a respectable father figure. Overall, the argument demonstrates high local relevance by linking the premises effectively to the conclusion."
+arg168818,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the comparison of the number of people who respected Farquhar over Raffles, indicating the level of leadership respect. This directly supports the conclusion that William Farquhar ought to be honored as the rightful founder of Singapore. However, the argument could have been strengthened by providing additional context or evidence to further solidify the claim."
+arg118518,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument provided includes premises that are largely irrelevant to the conclusion that India cannot lead the world. The references to oppressed people, wealth differences, language barriers, and comparisons to Western education do not directly support the main claim. The argument relies more on general negative perceptions rather than specific reasons why India lacks the potential to lead the world."
+arg219245,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant data about the growth and financial impact of the global bottled water industry, which indirectly supports the stance that banning plastic water bottles is not bad for the economy. However, the connection between the financial success of the industry and the potential impact of banning plastic water bottles on the economy is not directly established, making the relevance of the premises somewhat indirect."
+12567,evolution-vs-creation,creation,prompt38,3,"Final score: 3
+Reason: The argument directly challenges the scientific rigor of evolutionary theory by pointing out a specific example of logical fallacy in the dating methods used. This premise is highly relevant as it questions the validity of a key aspect of the opposing stance."
+arg168824,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as Raffles signing a treaty with the Temenggong and Sultan Hussien, Raffles laying out the foundation of Singapore's development, and Raffles appointing Farquhar to manage Singapore. These premises directly contribute to the conclusion that Raffles should be considered the rightful founder of Singapore. However, the connection between these premises and the conclusion could have been more explicitly stated for a higher score."
+1191878965,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 1
+Reason: The argument contains emotional language, personal attacks, and generalizations rather than logical premises that directly support the conclusion. The points raised do not provide a strong, relevant basis for the stance that porn is wrong."
+arg223675,tv-is-better-than-books,books,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points about the negative effects of TV, such as causing obesity, violence, and reduced learning. It also highlights the benefits of books in increasing imagination and creativity. However, the link between these points and the stance that ""books are better"" could be stronger. The argument lacks a clear, dominant premise that directly connects the negative aspects of TV to the superiority of books. Therefore, the relevance is medium."
+54187,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 2
+
+Reason: The argument provides premises that are somewhat relevant but incomplete and not strongly linked to the conclusion. The mention of porn being disgusting, exploitative, and unrealistic does not directly support the main claim that porn is wrong in a relationship. The idea that individuals should not seek sexual gratification outside of their relationship is a relevant premise but lacks strong logical connection to the conclusion. Overall, the premises are somewhat related but do not fully support the stance that porn is wrong in a relationship."
+arg336204,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear and logical progression from the premise that a strong healthy relationship with a parent leads to obedience in children, which directly supports the conclusion that parents should not use physical punishment like spanking. The emphasis on building respect and trust through friendly relationships is directly relevant to the stance against using spanking as a disciplinary method. The argument flows smoothly and each premise contributes directly to the overall conclusion."
+arg33298,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided is largely emotional and does not directly address the issue at hand. The reasoning revolves around personal feelings of love and commitment rather than providing logical or relevant support for the stance of not turning in a spouse who committed murder. The argument does not offer any concrete reasons or evidence to back up the conclusion, making it low in local relevance for the debate forum context."
+arg271353,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points about physical education focusing on teaching students about healthy lifestyles rather than just physical activities. It emphasizes the importance of education in this context and the negative impact of traditional physical education methods on students. However, the argument lacks a clear connection between the stance of not making physical education mandatory and the premises presented. The relevance is somewhat indirect and incomplete, leading to a medium score for local relevance."
+arg229241,christianity-or-atheism,atheism,prompt38,3,"Final score: 3
+
+Reason: The argument presents multiple premises that directly challenge the validity of Christianity and support the conclusion that atheism is the more logical position. The premises highlight conflicts with evidence, contradictions in teachings, and the lack of rationality in Christianity, all of which directly contribute to the acceptance of the conclusion. Therefore, the argument demonstrates high local relevance."
+13260,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 1
+
+Reason: The argument provided contains several flaws in terms of local relevance. The first premise that blames the woman for not using contraception effectively is not directly relevant to the conclusion that there should be exceptions for women who are victims of rape in the pro-life stance. The suggestion for exceptions for women who are raped is more relevant to the conclusion, but it lacks a strong logical connection to the initial premise. Overall, the argument lacks a coherent flow of reasoning and fails to establish strong links between the premises and the conclusion. Hence, it is rated low in terms of local relevance."
+arg33115,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 2
+
+Reason: The argument presents the idea that personal pursuit is important because individuals naturally prioritize themselves, which is a relevant premise. However, the argument lacks depth in connecting this premise to the conclusion that personal pursuit is preferable over advancing the common good. The reasoning provided is somewhat vague and does not establish a strong logical link between prioritizing oneself and the overall stance. Therefore, the relevance is medium."
+arg35591,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear premise that directly supports the conclusion, stating that it is better to be fatherless than to have a lousy father because having a lousy father can lead to disappointment and negative influences. This premise is logically connected to the conclusion and is the dominant premise in the argument. The argument also includes personal experiences and observations, which although emotional, do not detract from the overall logical flow of the argument."
+arg213555,tv-is-better-than-books,books,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple relevant premises that directly support the conclusion that books are better than television. The premises highlight the enlightening nature of books, their ability to stimulate the mind, and the negative comparison to television. The argument flows logically, with each premise contributing to the overall stance in a clear and connected manner."
+804,evolution-vs-creation,evolution,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any premises that directly support the conclusion that evolution is the superior stance in the evolution-vs-creation debate. The argument mainly consists of ad hominem attacks and generalizations about creationists, which do not logically contribute to the stance in favor of evolution. Therefore, the local relevance is low as the premises are largely irrelevant to the conclusion."
+71559,evolution-vs-creation,creation,prompt38,3,"Final score: 3
+
+Reason: The argument directly connects the complexity of biological design to the belief in creation, emphasizing the need for a creator. This premise is highly relevant as it directly supports the conclusion that Creationists require less faith than Evolutionists. The analogy drawn between the intricate design of cells and the creation of a computer further strengthens the argument's local relevance. The overall flow of the argument is logically connected and each premise contributes directly to the conclusion."
+arg219259,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant points about the distribution and safety of bottled water in developing countries, which directly relates to the stance that banning plastic water bottles is not bad for the economy. However, the connection between the distribution of bottled water and its economic impact could be further elaborated to strengthen the local relevance."
+arg198417,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant premises such as how changing fashion trends affect student behavior and safety in schools. However, the connection between fashion trends and academic success is not clearly established, making the relevance somewhat indirect. The argument would benefit from more explicit links between student appearance and their academic performance to strengthen the local relevance."
+arg649666,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 2
+
+Reason: The premises provided are somewhat relevant as they highlight the external geopolitical barriers that hinder India's potential to lead the world. However, they are indirect and do not fully prove India's global incapacity, making the argument medium in relevance."
+arg35758,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear and direct causal link between having a lousy father and the negative impact on personal behavior. The premise that a father is supposed to set a good example and that being fatherless allows the individual to set their own standards are highly relevant to supporting the conclusion that it is better to be fatherless than to have a lousy father. The premises logically and directly contribute to the acceptance of the conclusion, making the argument highly relevant."
+arg623493,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points such as India's historical richness, competitiveness in education, and potential for future success. However, the connection between these points and India's potential to lead the world is not explicitly clear. The premises are somewhat relevant but incomplete in directly supporting the conclusion."
+arg33126,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 2
+Reason: The argument presents relevant points about the importance of personal pursuit before advancing the common good, highlighting the need for means to help others. However, the connection between personal pursuit and the advancement of the common good is somewhat vague and not strongly linked. The argument lacks a clear and direct relationship between the premises and the conclusion, resulting in medium relevance."
+arg203922,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that school uniforms are a good idea. The premises include the significance of school uniforms in promoting peace, fidelity, and equality among students, as well as the idea that uniforms remove status barriers. These premises are directly relevant and logically connected to the conclusion, making the argument highly relevant."
+arg219258,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 2
+Reason: The argument provided contains relevant premises such as the impact on jobs and big corporations if bottled water is banned. However, the connection between these premises and the conclusion that banning bottled water is bad for the economy is not as strong as it could be. The argument lacks detailed explanation or evidence to fully support the stance. Therefore, the relevance is medium."
+54474,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 1
+
+Reason: The argument does not directly address the main claim of the pro-life stance, which is typically centered around the belief that life begins at conception and should be protected. The first premise about the embryo being considered human and having the potential to gain human form is somewhat relevant but lacks a clear connection to the conclusion. The second premise about the percentage of abortions performed on never married women and the question about giving the baby up for adoption, even in cases of rape, seems more focused on discussing alternatives to abortion rather than directly supporting the pro-life stance. Therefore, the argument lacks strong, direct relevance to the pro-life position."
+530,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 1
+
+Reason: The argument presented is largely irrelevant to the issue of whether allowing gay marriage is right. The argument focuses on the negative aspects of marriage and civil unions in a humorous manner without providing any direct support for the stance that allowing gay marriage is right. The premises do not contribute to the acceptance or rejection of the conclusion in a logical or relevant way."
+814,evolution-vs-creation,evolution,prompt38,3,"Final score: 3
+
+Reason: The argument clearly outlines the difference between science and theology, emphasizing that creationism does not adhere to the scientific method. This distinction directly supports the conclusion that evolution is a science, making it highly relevant."
+63512,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 3
+
+Reason: The argument provides a powerful and emotionally compelling story that directly supports the conclusion of being pro-choice. The story of the nine-year-old girl who tragically lost her life due to being denied an abortion due to religious beliefs highlights the importance of allowing women the right to choose in such extreme circumstances. This premise is highly relevant as it directly contributes to the acceptance of the pro-choice stance."
+arg33342,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear and direct premise that supports the conclusion that the spouse should be turned in if they committed murder. The statement ""I don't care what the reason was, she killed someone"" directly links the act of murder to the decision to turn in the spouse, showing a strong logical connection. This premise is crucial in supporting the overall stance and conclusion of the argument."
+arg167721,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear and direct link between Raffles' ambition and vision in selecting Singapore as a British base and the potential outcome if Singapore had remained sparsely inhabited. This premise directly supports the conclusion that Raffles, not Farquhar, should be honored as the rightful founder of Singapore. The argumentation is logically connected and relevant throughout."
+12421,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 3
+
+Reason: The argument focuses on the idea that the government should not be involved in the issue of marriage, emphasizing the separation of personal, religious matters from government regulation. This premise directly supports the conclusion that allowing gay marriage is wrong because it questions the role of the government in regulating marriage. The argument maintains a clear logical flow from the premise to the conclusion, making it highly relevant."
+31527,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points about the separation between Church and State, which is a key aspect of the issue of gay marriage. However, the argument fails to directly address the stance of allowing gay marriage being wrong. The focus on the role of politicians and lawmakers in marriage laws, while important, does not directly support the stance against allowing gay marriage. Therefore, the relevance is medium as the premises are somewhat related but incomplete in directly supporting the conclusion."
+12589,evolution-vs-creation,creation,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly address the issue of evolution vs. creation. The questions posed about why certain evolutionary changes are not observed today do not directly support the conclusion that creation is a more viable explanation. The premises are largely irrelevant to the central issue at hand, making the argument low in local relevance."
+12371,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 1
+
+Reason: The argument does not provide strong, relevant premises to support the conclusion that IE is better than Firefox. The mention of tabs and add-ons in IE7 and Firefox does not directly address the overall superiority of one browser over the other. The argument lacks clear, logical connections between the premises and the conclusion, leading to low relevance."
+12414,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 1
+
+Reason: 
+- The premise ""It goes against human nature and, as other fellow voters have mentioned, the definition of 'Marriage'"" is somewhat relevant but lacks specificity and direct connection to the conclusion. It touches on the concept of marriage but doesn't clearly explain how allowing gay marriage is wrong.
+- The premise ""You can't exclude religion from this argument, because that's what happened when people don't have faith or belief in any religion"" is low relevance. It introduces religion as a factor but doesn't clearly link it to the stance against gay marriage. It also relies on assumptions about the role of religion in defining right and wrong.
+- The argument lacks a dominant premise that strongly supports the conclusion that allowing gay marriage is wrong.
+- Overall, the premises are largely irrelevant, disconnected, and rely on assumptions rather than logical reasoning."
+14002,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear logical flow where the premise that if pornography and its producers were well respected by society, then no argument could be made that porn was degrading anyone directly supports the conclusion that the act of producing porn does not need to change, but rather the acceptance of it in society. This premise is the dominant one and contributes significantly to the overall argument. Additionally, the comparison with how society treats movie actors further reinforces the main point, making the argument highly locally relevant."
+29278,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that porn is wrong. These premises include the negative effects of addiction to porn, the unhealthy image it portrays of real sex, the promotion of sex based solely on pleasure, and the inspiration of crimes that abuse people's rights. Each premise contributes logically to the stance that porn is wrong, making the argument highly relevant."
+arg33289,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 3
+
+Reason: The argument provides clear and direct premises that support the conclusion that the spouse should be turned in to the police. The premises highlight the seriousness of the crime, the potential danger posed by the murderer, and the lack of trust that can exist in such a situation. All these premises directly contribute to the acceptance of the conclusion, making the argument highly relevant."
+arg33272,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 3
+
+Reason: The premise that ""I would have to turn them in because I don't think I could go on with life knowing that they've murdered someone"" directly supports the conclusion that the spouse should be turned in. The argument follows a logical progression from the premise to the conclusion, making it highly relevant."
+arg35669,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points such as preferring to be fatherless than have a lousy father because of the lack of concern for one's life. However, the argument is somewhat vague and lacks specificity in how being fatherless is better. The mention of finding another male role model is a bit disconnected from the main conclusion. Overall, the premises are somewhat relevant but incomplete, leading to a medium relevance score."
+63084,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 3
+
+Reason: The argument directly addresses the issue of gay marriage by highlighting the personal nature of religion and culture in relation to marriage. It explains how allowing gay marriage does not affect traditional marriages and emphasizes the individual choice aspect. The premises provided all directly support the conclusion that allowing gay marriage is right, making the argument highly relevant in the context of the debate forum."
+arg39274,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant points about the structure and mandatory nature of physical education classes in schools, particularly highlighting the differences between high school and lower grades. However, the connection between these points and the conclusion that physical education should not be mandatory in high schools is not as direct and clear as it could be, making the relevance of the premises somewhat incomplete and vague."
+arg54258,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the importance of physical education for kids to stay fit and healthy, the negative consequences of being lazy, and the benefits of teamwork. These premises directly support the conclusion that physical education should be mandatory in schools. However, the argument could benefit from additional evidence or examples to strengthen the overall relevance."
+arg33123,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 2
+
+Reason: The argument does contain relevant premises such as the importance of realizing one's common good before spreading it to others and the idea of being the spark that starts the fire for a world full of goodness. However, these premises are somewhat vague and not directly linked to the conclusion that personal pursuit is more important than advancing the common good. Therefore, the argument lacks strong, direct relevance to fully support the stance."
+arg33105,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 3
+
+Reason: The premise that ""it is better to help yourself before you can help others"" directly supports the conclusion that personal pursuit is more important than advancing the common good. The argument establishes a logical sequence where the inability to help others due to personal circumstances is used as evidence for prioritizing self-improvement. This premise is crucial in shaping the overall argument and directly contributes to the acceptance of the conclusion."
+arg35619,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 3
+
+Reason: The argument provides clear and direct premises that support the conclusion that having a lousy father is better than being fatherless. The scientific evidence supporting the importance of having both parents, the idea that people can change, and the availability of family therapy sessions all directly contribute to the main claim. The premises are logically connected and relevant to the conclusion, making the argument highly cohesive and locally relevant in the context of the debate forum."
+74039,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 3
+
+Reason: The argument directly addresses the issue of pro-choice vs. pro-life by emphasizing the importance of understanding and respecting the individual stories and experiences of women. It directly supports the stance of pro-choice by highlighting the need to consider the complexities and personal circumstances involved in the decision-making process. This premise is highly relevant as it contributes to the acceptance of the pro-choice conclusion."
+arg203869,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points about the benefits of school uniforms in terms of reducing stress and preventing wealth disparity. However, the argument also includes a personal anecdote about colored socks, which, while highlighting a potential downside of school uniforms, is less directly related to the main conclusion. This makes the relevance of the premises somewhat incomplete and vague, leading to a medium relevance score."
+arg35700,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points such as the importance of having a father figure for stability in childhood and the support provided by even a lousy father. However, the connection between these premises and the conclusion that having a lousy father is better than being fatherless is not as strong or direct as it could be. The argument lacks a clear causal link between the premises and the conclusion, making it somewhat relevant but incomplete."
+29393,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that porn is wrong when not done in moderation. The premises highlight the negative effects of porn addiction on intimacy, relationships, and perception of women, all of which contribute to the overall stance that porn is wrong. Each premise logically connects to the conclusion, making the argument highly relevant."
+arg219220,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 3
+
+Reason: The argument directly links the increased water extraction near bottling plants and the wastage of water in the purification process to the negative impact on nearby consumers and farmers. These premises are highly relevant as they provide clear reasons supporting the conclusion that plastic water bottles should be banned for emergencies only."
+arg35616,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,fatherless,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear conclusion that it is better to be fatherless than to have a lousy father. The premise that having a lousy father would be frustrating and stay with you forever directly supports this conclusion. The argument logically connects the hardship of being fatherless with the potential negative impact of having a lousy father, making the overall argument highly relevant."
+arg212151,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 1
+
+Reason: The argument does not provide strong, relevant premises to directly support the conclusion that school uniforms are a good idea. The main premise seems to be more focused on criticizing parents who do not enforce uniforms rather than providing solid reasoning for the benefits of uniforms. The argument lacks clear, logical connections between the premises and the stance taken."
+arg33141,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 1
+
+Reason: The argument primarily focuses on the negative characteristics of individuals rather than directly addressing how advancing the common good is not feasible in the real world. The discussion about people being selfish and self-centered, while somewhat related to the stance, does not provide a strong, logical link to the conclusion. The argument lacks clear premises that directly support the stance on advancing the common good, resulting in low relevance."
+arg168834,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear and direct premise that Farquhar contributed to Singapore's development, which directly supports the conclusion that he should be honored as the rightful founder of Singapore. The criticism of Raffles for not contributing to Singapore's development adds context and further strengthens the case for honoring Farquhar. Overall, the premises are logically connected and relevant to the conclusion, making the argument highly persuasive in the context of the debate forum."
+arg122478,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear and direct relevance to the conclusion that India is not ready to lead the world. The two premises mentioned focus on politicians' involvement in black money cases and their tendency to create issues out of trivial matters. While these points may reflect negatively on India's leadership readiness, they do not directly address the ability of the country to lead on a global scale. The argument would benefit from more specific and directly related premises to support the stance effectively."
+1641,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 2
+
+Reason: The argument includes relevant premises such as the comparison between the feelings of unborn children and fully-developed primates, questioning the pro-life point of view. However, the connection between protecting animal rights and the pro-choice stance is not directly linked, making the argument somewhat relevant but incomplete."
+arg33099,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points about how personal pursuits can be selfish and potentially harmful to others, advocating for advancing the common good instead. However, the connection between personal pursuits being selfish and the benefits of prioritizing the common good could be more explicitly stated to strengthen the relevance. Overall, the argument is somewhat relevant but lacks a strong, direct link between the premises and the conclusion."
+arg33086,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 2
+
+Reason: The argument presents premises that are somewhat relevant to the conclusion but are not fully developed or directly connected. The mention of personal fulfillment and the importance of helping others are related but not strongly linked to the stance of personal pursuit being better. The argument lacks a clear and strong connection between the premises and the conclusion, resulting in a medium relevance score."
+arg33070,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 2
+Reason: The argument provides reasons why personal pursuit is more important than advancing the common good, emphasizing the importance of self-care and balance. While the argument does support the stance taken, it lacks depth in directly linking personal pursuit to the rejection of advancing the common good. The balance of both aspects mentioned at the end slightly mitigates the strength of the stance, leading to a medium relevance score."
+arg244440,christianity-or-atheism,christianity,prompt38,3,"Final score: 1
+
+Reason: The argument lacks clear and direct premises that logically support the conclusion. While the author talks about the difference between atheism and faith, the connection to why atheists can stand to hear is weak. The argument seems more focused on personal beliefs rather than providing strong reasons for the conclusion."
+70855,evolution-vs-creation,creation,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear logical progression from questioning the origin of the universe to the assertion that there must have been a creator. Each step in the argument directly contributes to the conclusion that there must have been a creator, making the premises highly relevant to the stance of creation."
+arg33341,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks relevant premises that directly support the conclusion that the spouse should not be turned in if they committed murder. The argument mainly focuses on the author's emotional response and willingness to help the spouse without providing solid reasoning or evidence to support their stance. The lack of logical connections between the premises and the conclusion results in a low score for local relevance."
+arg334934,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 3
+
+Reason: 
+1. The premise that spanking might cause a child to grow up traumatized and feel unloved directly supports the conclusion that parents shouldn't use spanking as a discipline method.
+2. The premise that spanking can lead to low self-esteem is also directly relevant to the argument against using spanking.
+3. The idea that parents are full of anger and not thinking logically when spanking is another strong premise that supports the stance against spanking.
+4. All the premises are logically connected and contribute to the rejection of using spanking, making the argument highly relevant."
+arg35615,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Every father has a certain connection with their children and that shapes and molds a son or daughter's character and personality"" directly supports the conclusion that having a lousy father is still better than being fatherless. This premise establishes a crucial link between the presence of a father, regardless of quality, and the impact on a child's development, making it highly relevant to the argument."
+arg200706,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 3
+
+Reason: The argument directly links school uniforms to the destruction of creativity, highlighting how strict guidelines on casual clothes turn them into a twisted form of uniform. This premise directly supports the conclusion that school uniforms are a bad idea, making it highly relevant."
+arg108968,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly address the issue of whether India has the potential to lead the world. It instead makes a historical analogy that is more of a joke or a humorous observation rather than a serious argument against India's potential for global leadership. As a result, the argument lacks local relevance to the main issue at hand."
+arg229317,christianity-or-atheism,christianity,prompt38,3,"Final score: 1
+
+Reason: The argument focuses more on attacking atheism and promoting Christianity rather than providing clear and direct reasons why Christianity promotes better morals and ethics. The premises are more about demeaning atheism and Christ as a better example, which does not directly contribute to supporting the conclusion that Christianity promotes better morals and ethics."
+arg33339,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 2
+
+Reason: The argument contains relevant premises such as the seriousness of the crime of murder, concerns about safety and well-being, and the impact on the individual's mental state. These premises contribute to the conclusion that the individual would turn in their spouse. However, there are elements of emotional reasoning present, such as the use of terms like ""crazy woman,"" which slightly reduce the overall relevance of the argument."
+arg203471,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 1
+
+Reason: The argument does not provide relevant premises that directly support the conclusion that physical education should not be mandatory in schools. The only somewhat relevant point is that students should use their class time towards their careers instead of physical education, but this is not strongly linked to the stance taken. The argument lacks strong logical connections between the premises and the conclusion, resulting in low local relevance."
+arg33279,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 2
+
+Reason: The argument presents premises that are somewhat relevant to the conclusion that the individual would not turn in their spouse for murder. The premise that the individual would need to sympathize with their spouse and understand the situation before deciding not to turn them in is moderately relevant. However, the argument lacks a strong, direct connection between the premise and the conclusion, making it incomplete and somewhat vague in its support."
+arg106091,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 2
+Reason: The argument presents relevant points such as India's potential in international trade and investments, which contribute positively to the stance that India has the potential to lead the world. However, the argument lacks direct connections to the conclusion that India can lead the world, making the relevance somewhat indirect."
+28415,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that women should have the right to give up a child if they cannot support it emotionally, physically, or financially. The premise highlights the responsibility and maturity required to make such a decision, which logically connects to the stance of being pro-choice. Therefore, the argument demonstrates high local relevance."
+arg118660,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument provided is largely irrelevant to the issue of whether India has the potential to lead the world. The mention of manpower, army size, national pride, and scientists in NASA, while potentially positive aspects of India, do not directly contribute to the argument of India's leadership potential on a global scale. The argument lacks a clear logical connection between the premises and the conclusion, resulting in low relevance."
+460,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 3
+
+Reason: The argument presents multiple premises that directly contribute to the conclusion that Firefox is a superior browser. The mention of security, extendibility, and memory optimization all support the stance that Firefox is a better choice compared to Internet Explorer. Each premise logically connects to the conclusion, making the argument highly relevant."
+arg236641,christianity-or-atheism,christianity,prompt38,3,"Final score: 2
+
+Reason: The argument provided discusses personal beliefs and experiences in relation to Christianity, emphasizing a shift towards believing in God rather than organized religion. While the argument provides insight into the individual's journey and perspective, it lacks direct relevance to the overall stance of supporting Christianity in a debate forum context. The focus on personal faith and interpretation of beliefs, rather than presenting concrete evidence or reasoning for the superiority of Christianity, reduces the local relevance of the argument."
+arg33243,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any clear, logical premises that directly support the conclusion that one should not turn in their spouse if they committed murder. The argument mainly focuses on trust and secrecy without providing any substantial reasons or evidence. Therefore, the local relevance is low as the premises are largely irrelevant and disconnected from the conclusion."
+arg33060,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 2
+
+Reason: The argument presents premises that are somewhat relevant to the conclusion that advancing the common good is better than personal pursuit. The idea that it is better to help others than to think about oneself and the need to improve the community first contribute to the support of the conclusion, albeit in a vague and general manner. The argument lacks strong, direct connections between the premises and the conclusion, resulting in a medium relevance score."
+arg33127,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points about the importance of personal pursuit in order to eventually help others. However, the connection between personal pursuit and helping others could be more explicit and direct. The argument lacks specificity in how exactly personal pursuit leads to helping others, making the relevance somewhat weak."
+13270,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that being pro-life is justified by questioning why an innocent baby should be punished with death for someone else's crime. The premise of giving the baby up for adoption instead of aborting it further strengthens the pro-life stance. The emotional trauma argument also adds to the relevance by highlighting that emotional distress would still occur even without the baby. Overall, the premises are directly connected and logically support the pro-life stance, making the argument highly relevant."
+arg585674,tv-is-better-than-books,tv,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear and direct connection between the ability of TV to convey information more powerfully and immediately compared to books. This premise directly supports the conclusion that TV is better than books, making it highly relevant. Additionally, the argument mentions that books take too much time, which also contributes to the idea that TV provides information faster, although this premise is not as strong as the first one. Overall, the premises logically support the conclusion, resulting in a high relevance score of 3."
+arg479199,tv-is-better-than-books,tv,prompt38,3,"Final score: 2
+
+Reason: The argument provides reasons why TV is better than books, such as the convenience and accessibility of educational programs, the ability to cater to people with disabilities, and the timeliness and accuracy of information. These premises are somewhat relevant but could be more directly linked to the conclusion."
+arg110967,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 2
+
+Reason: The argument presents premises that are somewhat relevant but incomplete in directly supporting the conclusion. The statement about students being responsible for their actions and taxpayers paying for physical education activities are related to the stance against mandatory physical education in schools, but they lack strong logical connections to fully support the conclusion."
+13998,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the positive impact of porn on the author's love life and the legality and consent aspect. However, the connection between these premises and the conclusion that porn is not wrong is not as direct or strong. The argument could benefit from more explicit reasoning linking the premises to the stance."
+arg168803,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear historical context by highlighting Raffles' town plan and the formation of the Town Plan Committee, directly supporting the conclusion that Raffles should be honored as the rightful founder of Singapore. The premises logically contribute to the acceptance of the conclusion without any irrelevant or emotional elements."
+arg33075,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant historical examples of individuals who made significant advancements for the common good, such as the founding fathers, Thomas Edison, George Washington, and Martin Luther King Jr. These examples support the stance of advancing the common good by demonstrating how individuals can change the world through their contributions. However, the argument lacks direct and explicit connections between these examples and the conclusion that striving for the common good can change the world forever. The relevance of the premises is somewhat indirect, focusing more on historical achievements rather than directly supporting the idea that advancements for the common good lead to lasting change."
+817,evolution-vs-creation,evolution,prompt38,3,"Final score: 3
+
+Reason: The argument provides a clear premise that radiometric dating is scientific rigor due to being independent, observable, and falsifiable. This premise directly supports the conclusion that evolution is the preferred stance. The recommendation for further information does not detract from the logical flow of the argument."
+arg363603,tv-is-better-than-books,tv,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points about the benefits of TV over books, such as the ability to switch between informational channels and genres for learning and relaxation. However, the connection between these points and the conclusion that TV is better than books is somewhat indirect and could be further strengthened."
+1633,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 3
+
+Reason: The premise that ""If a woman is raped and left with the bastard child of the man who raped her and severely emotionally traumatized her, she should have the decision to give up that baby"" directly supports the conclusion that she should have the choice to make decisions about the baby in such extreme circumstances. The premise is highly relevant and logically connected to the conclusion, making the argument have high local relevance."
+arg168822,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that William Farquhar ought to be honored as the rightful founder of Singapore by providing evidence of Raffles neglecting Singapore and the negative outcomes of countries he managed, which establishes the credibility and importance of Farquhar's contributions."
+arg33282,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 1
+
+Reason: The argument provided is largely irrelevant to the issue at hand. The argument focuses on the potential danger of the spouse turning on the confidant rather than directly addressing the moral dilemma of whether to turn in a spouse who committed murder. The argument does not provide clear reasoning or evidence to support the stance of turning in the spouse, making it low in local relevance."
+12402,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant points regarding the definition of marriage and the use of the term ""marriage"" in the context of gay marriage. However, the connection between these points and the stance that allowing gay marriage is wrong is not as direct or strong. Therefore, the argument is somewhat relevant but lacks a clear and strong link to the conclusion."
+arg219227,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 3
+
+Reason: The argument provides specific examples of the environmental impact of transporting bottled water, directly supporting the conclusion that plastic water bottles should only be used in emergencies. The premises are logically connected to the stance and contribute significantly to the overall argument."
+arg159445,tv-is-better-than-books,books,prompt38,3,"Final score: 3
+
+Reason: 
+1. The premise that books offer improvement with grammar and spelling skills directly supports the conclusion that books are better than TV for educational purposes.
+2. The premise that books allow for more creativity and imagination compared to TV also contributes to the argument in favor of books.
+3. The ability to take books anywhere without disrupting anyone adds to the practicality and convenience aspect of choosing books over TV.
+
+Overall, the premises are directly relevant and logically connected to the conclusion, making the argument highly relevant."
+33506,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 2
+
+Reason: While the argument provides reasons supporting the conclusion that allowing gay marriage is right, such as the fundamental right of equal happiness for gays and the positive impact on the government's image, the connection between the premises and the conclusion is somewhat indirect. The argument does not clearly establish a strong logical link between the premises and the conclusion, leading to a medium relevance score."
+arg168836,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 1
+
+Reason: The argument lacks clear and direct premises that logically support the conclusion that Raffles, not Farquhar, should be honored as the rightful founder of Singapore. The statement about Farquhar having a boss and the need to be in a certain position to be a founder are somewhat relevant but are weakly connected to the conclusion. The argument does not provide strong, concrete reasons to support the stance that Raffles is the rightful founder, resulting in low local relevance."
+arg33118,personal-pursuit-or-advancing-the-common-good,personal-pursuit,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong premises that directly support the conclusion that personal pursuit is better. The only relevant point made is that it is your responsibility to decide what you want to do with your life. The mention of helping others succeed in reaching their goals is somewhat related but not strongly connected to the main claim. Overall, the argument lacks multiple directly relevant premises, making it low in local relevance."
+arg168835,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as Raffles providing plans and ideas for Singapore's development, as well as the fact that he had to leave due to orders from superiors. These premises directly contribute to the conclusion that it was common sense for Raffles to leave his subordinate to finish his ideas, even though he did not work closely with the population. However, the argument could be strengthened by including more specific details or examples to further solidify the link between the premises and the conclusion."
+arg126374,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant points about India's economic strength compared to military power, which is a unique perspective on leadership potential. However, the argument lacks depth in explaining how this economic strength translates into leadership on a global scale. Additionally, the statement about power and weapons not working anymore is vague and not directly linked to the conclusion about India leading the world. Overall, the premises are somewhat relevant but incomplete and not strongly connected to the conclusion."
+822,evolution-vs-creation,evolution,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly address the stance of evolution in the context of the evolution-vs-creation debate. Instead, it diverges into a comparison between Creationism and a puzzle solved by waving a magic wand, which is not directly relevant to the evolution argument. The mention of not understanding evolution and recommending reading books does not contribute significantly to the local relevance of the argument."
+arg585714,tv-is-better-than-books,books,prompt38,3,"Final score: 3
+
+Reason: All premises directly support the conclusion that books are better than TV by highlighting the benefits of reading books over watching TV in terms of eye health, brain engagement, spelling, writing, and reading skills. Each premise contributes to the overall argument in a logical and relevant manner."
+arg334884,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the comparison between the disciplined behavior of siblings who were spanked versus the youngest sister who was not spanked. This comparison directly supports the conclusion that spanking should be used as a last resort for discipline. However, the argument could benefit from additional evidence or reasoning to strengthen the connection between the premise and the conclusion."
+arg199549,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 3
+Reason: The argument presents a clear premise that school uniforms deprive children of their individuality, which directly supports the conclusion that school uniforms are a bad idea. The stress on unity in diversity and socialization further adds to the relevance of the argument, making it logically connected and directly contributing to the stance against school uniforms."
+28498,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 1
+
+Reason: The argument lacks clear premises that directly support the conclusion. The statement ""The only other choices are, adoption or keep it"" sets up the issue but does not provide a strong logical connection to the stance of being pro-choice. The subsequent statements about adoption and suffering are vague and do not establish a strong case for the pro-choice position. The argument also includes a somewhat disconnected statement about deciding one woman's pregnancy, which is not directly tied to the main conclusion. Overall, the lack of clear, relevant premises lowers the local relevance score to 1."
+arg33323,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Murder under any circumstance is not right"" directly supports the conclusion that the individual would turn in their spouse for committing murder. The argument flows logically from the premise to the conclusion, making it highly relevant in the context of the debate forum."
+12388,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear and direct link between the security architecture of browsers (specifically IE7 on Vista with protected mode) and the preference for a browser with better security. This premise directly supports the conclusion that one browser is preferred over the other based on security considerations, making it highly relevant."
+arg542561,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant points about how school uniforms can help students focus on education rather than clothing, instill discipline, and promote equality among students of different material statuses. However, the argument lacks depth and detail in explaining how these factors directly lead to the conclusion that school uniforms are a very good idea. Therefore, the relevance is moderate, and the argument could be strengthened with more explicit connections between the premises and the conclusion."
+arg33293,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 1
+
+Reason: The argument provided is unclear and contradictory. The author states that they would turn in their wife for committing murder because it's wrong, but then mentions they wouldn't want her to leave them for a long period of time. This inconsistency weakens the overall relevance of the argument and its connection to the conclusion. The reasoning lacks coherence and logical flow, leading to a low score for Local Relevance."
+arg33233,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 2
+
+Reason: The argument provided includes relevant premises such as the trust between spouses and the potential consequences of the situation. However, the connection between these premises and the conclusion that the spouse should not be turned in for murder is not clearly established. The argument lacks a strong, direct link between the premises and the stance taken, resulting in a medium relevance score."
+arg168780,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as Farquhar carrying out the 'grand plan' of Raffles and developing Singapore to what it is today. However, the connection between these premises and the conclusion that Farquhar ought to be honored as the rightful founder of Singapore is not as direct and strong as it could be. This makes the argument somewhat relevant but incomplete, leading to a medium relevance score."
+arg336222,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points such as the historical context of spanking being more accepted in the past and the observation of current trends in children's behavior. However, the connection between these points and the conclusion that parents should use spanking as a discipline method is not strong enough. The argument lacks a clear causal link between the premises and the stance, making it somewhat relevant but incomplete in supporting the conclusion."
+70668,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear conclusion that abortion is only acceptable in specific circumstances where the mother's life is at risk. The premise provided directly supports this conclusion by outlining the one situation in which the author believes abortion is necessary. This premise is logically connected and directly relevant to the conclusion, making the argument highly relevant in the context of the debate forum on pro-life vs. pro-choice."
+arg219244,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant information about the cultural and historical context in Western Europe that leads to the consumption of bottled water. However, the connection between this premise and the stance that banning plastic water bottles is not bad for the economy is not direct or explicit. The argument lacks a clear link between the cultural background discussed and the economic impact of banning plastic water bottles, making the relevance moderate."
+arg35698,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+Reason: The argument presents relevant points about the negative impact of having a lousy father, such as learning bad behavior and lacking positive role models. However, the connection to the conclusion that it is better to be fatherless is not as direct and could be strengthened. Additionally, the argument includes emotional elements that do not contribute significantly to the logical flow. Overall, the relevance is medium as the premises are somewhat related but not strongly linked to the conclusion."
+37675,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that ""porn is not wrong"" by drawing parallels with other forms of entertainment like songs with swear words or sex scenes in movies. The premise that if you do not like porn, you should not watch it, and if you like it, it is your right to watch it, provides direct and logical support for the stance that porn is not wrong."
+arg33288,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 1
+
+Reason: The premise provided, ""I would do everything in my power to protect my love, even if that means taking this horrible secret to the grave,"" is more of a general statement about the individual's personal feelings and beliefs rather than directly supporting the conclusion that one should not turn in their spouse for murder. It lacks a clear logical connection to the stance taken."
+12466,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument provided is largely irrelevant, disconnected, and filled with discriminatory and offensive language. The premise that ""gays are overrated"" and that they are the product of negative circumstances like abuse or liberal weakness does not logically or directly support the conclusion that allowing gay marriage is wrong. Additionally, the statement that ""nobody would really care what you do"" if gay individuals stopped calling attention to themselves is dismissive and lacks relevance to the main argument. Overall, the argument lacks logical connections and is based on discriminatory views rather than reasoned analysis."
+arg238468,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong, relevant premises to support the conclusion that school uniforms are a bad idea. The only premise mentioned is that wearing a uniform looks nice and respectful, but this is more of a personal opinion rather than a concrete reason against school uniforms. Additionally, the argument does not address any potential drawbacks or issues with school uniforms, making it largely irrelevant in the context of debating whether school uniforms are good or bad."
+arg219213,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 3
+Reason: The argument directly supports the conclusion that plastic water bottles are unsustainable by providing evidence of the market size and growth rate, leading to the assertion that bottled water is not sustainable. The premise is highly relevant as it contributes directly to the acceptance of the conclusion."
+arg168804,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 3
+
+Reason: The premise that Farquhar solved the problems in Singapore using his own money by rewarding people for catching pests directly supports the conclusion that he should be honored as the rightful founder of Singapore. It provides a clear and logical reason for why he deserves recognition for his actions."
+arg198954,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant premises such as the lack of individuality expression, discomfort, and potential coldness due to uniforms. However, the connection between these premises and the conclusion that school uniforms are bad is somewhat weak and not fully developed. The relevance is there but could be more explicit and directly connected to the stance taken."
+458,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points such as the availability of plugins, themes, and innovations in Firefox compared to Internet Explorer. However, the connection between these points and the conclusion that Firefox is better than Internet Explorer is not as direct or strong. The argument lacks a clear dominant premise that strongly supports the conclusion, making it somewhat relevant but incomplete."
+13989,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant context by discussing the lack of a pressing need for the government to outlaw pornography and highlighting Europe's acceptance of various forms of content. However, the connection between these premises and the conclusion that ""pornography is not wrong"" is somewhat indirect and lacks a clear logical link. Therefore, the argument falls into the medium relevance category."
+arg200133,is-the-school-uniform-a-good-or-bad-idea,good,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear and direct relevance to the stance that school uniforms are a good idea. The argument discusses the appearance of a bully wearing a uniform and how it might make them look good, but this does not directly support the idea that school uniforms are beneficial for students. The argument also briefly mentions dressing sense and interviews, but the connection to the overall stance is weak and not well-developed. Therefore, the local relevance of the argument is low."
+arg399267,tv-is-better-than-books,tv,prompt38,3,"Final score: 3
+Reason: The argument directly supports the conclusion that TV is better than books by highlighting the advantage of TV in providing content in different languages, which is a key factor in the debate. The premise is logically connected and contributes significantly to the stance that TV is superior."
+arg399270,tv-is-better-than-books,tv,prompt38,3,"Final score: 2
+
+Reason: The premises provided in the argument are somewhat relevant as they highlight the limitations of books and newspapers in providing real-time information and emergency updates compared to TV. However, the connection between these premises and the conclusion that TV is better than books is not as direct and strong. The argument lacks a clear and strong link between the premises and the stance, resulting in a medium relevance score."
+arg238473,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 2
+Reason: The argument provides some relevant points such as how a school uniform ensures decency and covers parts of the body that the school may not want students to show. However, the connection between these points and the conclusion that school uniforms are bad is not strong enough. The argument lacks depth and fails to fully justify why school uniforms are considered a bad idea, resulting in a medium relevance score."
+arg439197,christianity-or-atheism,atheism,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the lack of evidence in Christianity to soothe curiosity and the fact that Christianity raises unanswered questions. These premises directly support the conclusion of choosing atheism over Christianity. However, the argument also contains emotional elements and lacks specificity in addressing the relevance of each premise, leading to a medium relevance score."
+arg168801,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Farquhar contributed significantly, even forking out his own money to start up the colony carved out of the jungle, by first offering money as an incentive for people to hunt and to exterminate rats and centipedes"" directly supports the conclusion that William Farquhar ought to be honored as the rightful founder of Singapore. This premise provides clear evidence of Farquhar's active involvement and contributions, contrasting it with Raffles' lack of similar actions, making it highly relevant to the argument."
+arg7751,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 3
+
+Reason: The argument provides two key premises that directly support the conclusion. The first premise highlights the importance of developing good habits through physical education, which is directly relevant to the benefits of making it mandatory in schools. The second premise emphasizes the value of teamwork, which is a unique aspect of physical education not found in other classes, further strengthening the argument for its mandatory inclusion. Both premises are logically connected to the conclusion, making the argument highly relevant."
+arg575745,christianity-or-atheism,atheism,prompt38,3,"Final score: 3
+
+Reason: The argument directly compares the approach of science and religion, highlighting how science acknowledges its limitations while religion tends to be dogmatic. This premise directly supports the conclusion that atheism is a more reasonable stance than Christianity, making it highly relevant in the context of the debate forum."
+33187,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong relevance to the issue of Firefox vs. Internet Explorer. The statement about preferring IE due to design and ease of use does not directly address the comparison between the two browsers. The mention of not wanting to transfer bookmarks again also does not contribute significantly to the debate about which browser is better. Therefore, the argument is deemed to have low relevance to the issue at hand."
+33757,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 3
+
+Reason: The argument provides multiple premises that directly support the conclusion that Firefox is better than Internet Explorer. The premises highlight the safety, speed, customization options, and originality of Firefox, all of which contribute to the superiority of Firefox over Internet Explorer. Each premise logically connects to the conclusion, making the argument highly relevant in the context of comparing the two web browsers."
+71821,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear and coherent premises that directly support the conclusion that ""porn is wrong."" The argument is mostly emotional and contains rhetorical statements that do not contribute logically to the stance. The mention of kids watching and doing wrong things is somewhat related but is not developed into a strong premise. Overall, the lack of clear and logically connected premises results in a low relevance score."
+arg636360,christianity-or-atheism,christianity,prompt38,3,"Final score: 2
+
+Reason: The argument provided discusses the importance of faith in Christianity by comparing it to the concept of gravity. While the premise about faith being a key component of Christianity is directly relevant to the stance of supporting Christianity, the analogy to gravity, although interesting, is not as directly linked to the conclusion. This slightly reduces the overall relevance of the argument, making it a medium relevance score."
+1661,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 3
+
+Reason: The argument presents a clear conclusion that the government should not have the right to make decisions about abortion, and this conclusion is directly supported by the premise that this decision should be made by the parents of the unborn child. The premise is highly relevant as it directly contributes to the acceptance of the conclusion. The argument maintains a logical flow and the premise directly connects to the main claim without any irrelevant or emotional statements."
+arg33089,personal-pursuit-or-advancing-the-common-good,advancing-the-common-good,prompt38,3,"Final score: 3
+
+Reason: The premise provided in the argument directly supports the conclusion that advancing the common good is preferred over personal pursuits. The statement emphasizes the impact of helping others, which aligns with the stance of advancing the common good. This premise is logically connected to the conclusion and contributes significantly to the overall argument."
+arg335047,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 2
+
+Reason: The premise that ""Parents should use spanking as an option to discipline only when it's needed"" directly supports the conclusion that parents should use spanking as a form of discipline. However, the specificity of when it is needed after several warnings could be considered somewhat vague, making it a medium relevance premise."
+823,evolution-vs-creation,evolution,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion by proposing that evolution could have been the method through which God created, thereby reconciling the two perspectives. The premises logically build upon each other, leading to the conclusion that evolution through creation is the final answer. Each premise contributes directly to the acceptance of the conclusion, making the argument highly relevant in the context of the debate forum."
+arg334959,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points about the need for discipline and the potential effectiveness of spanking in certain situations. However, the argument lacks depth and clarity in explaining why spanking should be considered a viable option for discipline, leading to a medium relevance score."
+13259,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant premises such as the idea that if the entity being removed does not feel pain or is not connected to the individual in a meaningful way, then it is no longer considered part of the individual. However, the connection to the pro-life stance and the main conclusion is not as direct and clear, leading to a medium relevance score."
+arg219293,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant information about the recycling habits of Americans, which is somewhat related to the stance that banning plastic water bottles is not bad for the economy. However, the focus on recycling rates does not directly address the economic impact of banning plastic water bottles. The argument lacks a clear connection between the recycling behavior of Americans and the economic implications of banning plastic water bottles, making the relevance of the premise medium."
+arg33319,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 2
+
+Reason: The argument presents relevant premises such as the circumstances of the murder (self-defense vs. intentional), which directly impact the decision to turn in the spouse. However, the argument lacks depth and detail in exploring the implications of these circumstances, making the relevance somewhat incomplete and vague."
+arg334943,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 2
+
+Reason: The premise that ""spanking might affect the relationship between the child and parents"" directly supports the conclusion that parents should not use spanking as a discipline method. However, the premise that ""children can pick up on the parents' attitude acting violent"" is somewhat relevant but not as directly connected to the conclusion. The mention of better ways to solve problems using other techniques is also relevant but slightly vague in terms of how it directly supports the stance against spanking. Overall, the argument contains relevant points but lacks a strong, direct connection between all the premises and the conclusion."
+arg123380,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong, direct premises that logically support the conclusion that India has the potential to lead the world. The premise mentioned about India being a secular state and having knowledge of different countries does not directly link to the ability to lead the world without causing any nuisance. The connection between the premises and the conclusion is weak, resulting in low relevance."
+arg485419,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 1
+
+Reason: The argument does not provide any relevant premises to support the conclusion that physical education should not be mandatory in schools. The mention of bullying in PE does not directly address the issue of whether it should be mandatory or not. The argument lacks logical connection between the premises and the stance taken."
+71943,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear, logical premises that directly support the conclusion that porn is wrong. The mention of abnormal psychology and disorders does not directly tie back to the stance that porn is wrong, making the relevance low. Additionally, the argument is vague and lacks a clear structure, leading to a low score for Local Relevance."
+14000,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 2
+Reason: The argument provides some relevant points such as how porn can be considered acceptable in certain situations and even as an art form. However, the connection between these points and the main conclusion that ""porn is not wrong"" could be further strengthened. Additionally, the argument lacks depth in addressing potential counterarguments or addressing the nuances of the issue, leading to a medium relevance score."
+30529,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Gay Marriage is a personal choice made from personal beliefs"" directly supports the conclusion that allowing gay marriage is right. It establishes the idea that individuals should have the right to make personal choices regarding marriage, regardless of their sexual orientation. This premise is logically connected to the stance and contributes significantly to the argument's overall coherence."
+arg580842,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as Raffles having a vision for Singapore and working towards it, Farquhar developing Singapore poorly after Raffles left, and Raffles feeling disappointed as a result. These premises directly contribute to the conclusion that Raffles, not Farquhar, should be honored as the rightful founder of Singapore. However, the connection between the premises and the conclusion could be more explicit and stronger, leading to a medium relevance score."
+arg33270,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong premises that directly support the conclusion. The only premise mentioned is the personal sentiment of not wanting to turn in one's spouse, which is more emotional and subjective rather than logically connected to the stance of not turning them in for committing murder. The argument does not provide any solid reasoning or evidence to back up the stance taken."
+arg106426,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the presence of competition from China and India's ability to make order out of chaos. However, the connection between these premises and the conclusion that India has the potential to lead the world is somewhat indirect and lacks strong logical support. Therefore, the argument falls into the medium relevance category."
+67160,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear and logically connected premises that directly support the conclusion that allowing gay marriage is right. The statement ""Just because they are gay does not mean that they don't have a right to be happy!"" is the closest to being relevant, but it is still quite general and lacks depth. The reference to living in the 21st century and comparing to everyone else being allowed to get married are weaker and more rhetorical rather than directly relevant to the conclusion. Overall, the argument lacks strong, directly relevant premises."
+27868,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 2
+
+Reason: The argument presents the premise that ""porn has opened the doors to new crimes,"" which is directly related to the conclusion that ""porn is wrong."" This premise contributes significantly to the argument's stance and provides a logical connection between the issue and the conclusion. However, the argument could have been strengthened by including more specific examples or data to support this premise."
+arg33280,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,yes,prompt38,3,"Final score: 3
+Reason: The argument presents a clear and direct premise that supports the conclusion. The statement ""Murder is premeditated and intentional so you never know if later on down the line they will turn on you"" directly links the act of murder by the spouse to the potential danger it poses to the person they confided in. This premise is highly relevant in supporting the stance that the individual would turn in their spouse."
+arg335097,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 1
+
+Reason: The argument provided only includes one premise, which is that ""spankings are painful enough for children to learn to avoid doing the wrong things."" This premise, although providing a reason for the conclusion, lacks depth and does not offer a strong logical connection to fully support the stance that parents should use spanking as a disciplinary option."
+44125,evolution-vs-creation,creation,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly address the issue of evolution vs. creation. The mention of living in a simulated universe does not directly support the stance of creation. Therefore, the relevance of the argument to the issue and stance is low."
+arg270902,christianity-or-atheism,atheism,prompt38,3,"Final score: 3
+
+Reason: The argument directly links religion to causing wars, encouraging prejudice, racism, sexism, and homophobia, and promoting hate. These premises all contribute directly to the conclusion that it is time to put a stop to religion. Each premise logically supports the overall stance of atheism by highlighting the negative aspects of religion. Therefore, the argument has high local relevance."
+arg35720,is-it-better-to-have-a-lousy-father-or-to-be-fatherless,lousy-father,prompt38,3,"Final score: 2
+Reason: The argument presents the idea that having a lousy father is better than being fatherless due to the potential negative impact of not having a father figure in one's life. The premise that having a lousy father is better in terms of having some form of paternal influence, even if negative, directly supports the conclusion. However, the argument lacks additional premises or evidence to further strengthen the reasoning. Overall, the argument is somewhat relevant but incomplete in its support for the conclusion."
+arg335095,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Spanking should not be an option to discipline a child, parents have a lot other options before spanking"" directly supports the conclusion that parents should not use spanking as a disciplinary method. It provides a clear alternative approach to discipline, making it highly relevant to the argument."
+arg168774,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Farquhar was the one to implement the actual operations, whereas Raffles only came up with the ideas"" directly supports the conclusion that William Farquhar ought to be honored as the rightful founder of Singapore. This premise provides a clear reason why Farquhar should be recognized for his contributions, making it highly relevant to the argument."
+arg231491,christianity-or-atheism,atheism,prompt38,3,"Final score: 1
+
+Reason: The argument presented is largely irrelevant to the issue of Christianity vs. atheism. It focuses on a general criticism of religious people's arguments rather than providing specific reasons or evidence supporting atheism. The argument does not directly address the stance taken on the issue and does not contribute to the debate in a meaningful way."
+12383,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant points about the limitations of using Firefox due to its high memory consumption, which directly supports the conclusion that Firefox is not the best browser option for the user's system. The mention of RAM limitations and the need to use multiple programs simultaneously adds to the local relevance of the argument. However, the argument lacks broader context or comparison with other browsers, which could have strengthened the relevance further."
+79918,evolution-vs-creation,evolution,prompt38,3,"Final score: 1
+
+Reason: The argument lacks depth and specificity in connecting the premise to the conclusion. While the idea of adaptation and diversity is mentioned, it is not directly linked to the stance of evolution being superior to creation. The argument does not provide a strong logical connection between the premise and the conclusion, resulting in low relevance."
+arg312577,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided only offers one premise, which is that in 8th grade, students have a lot going on and their time may be better used for studying instead of mandatory P.E. This premise does not directly support the conclusion that P.E. should be optional in 8th grade. It lacks a clear connection or logical reasoning to justify the stance of making P.E. optional. Therefore, the argument is deemed to have low relevance."
+arg168790,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as Raffles setting up schools for the Chinese and Malays and Farquhar's actions being motivated by control. These premises directly contribute to the conclusion that Raffles, not Farquhar, should be honored as the rightful founder of Singapore. However, the argument could have been strengthened with more specific examples or evidence to further solidify the connection between the premises and the conclusion."
+arg148559,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 2
+Reason: The argument provides reasons for why physical education should be mandatory in schools, focusing on the health benefits for students to avoid obesity. The premise directly supports the conclusion by highlighting the positive impact of physical education on students' health, making it somewhat relevant. However, the argument could be strengthened by including additional reasons or evidence to further support the stance."
+arg213296,tv-is-better-than-books,books,prompt38,3,"Final score: 2
+Reason: The premise that reading books helps save money by not requiring additional devices or electricity is somewhat relevant to the conclusion that books are better than TV. However, it does not directly address the comparison between TV and books in terms of quality, enjoyment, or other factors that could strengthen the argument for books. This premise provides some context but falls short of fully supporting the stance."
+arg334924,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 2
+
+Reason: The argument presents some relevant points, such as the idea that different punishments work for different children and that traditional forms of punishment may not always be effective. However, the connection between the premises and the conclusion is not as strong as it could be. The argument lacks a clear causal link between the premise and the conclusion, making it somewhat vague and incomplete in its support for the stance."
+arg135648,tv-is-better-than-books,books,prompt38,3,"Final score: 3
+
+Reason: The argument provides a list of specific examples of famous books such as ""One Flew over the Cuckoos Nest"" and ""1984,"" highlighting the richness and depth of the worlds described in books. This premise directly supports the conclusion that there is very little that beats the world described in books, making it highly relevant to the argument."
+arg168830,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as Farquar staying in Singapore and solving problems compared to Raffles, who came and left. This directly supports the conclusion that Farquar should be honored as the rightful founder of Singapore. However, the argument could be strengthened by providing more specific examples of the problems Farquar solved and the impact of his actions compared to Raffles. Overall, the argument is moderately relevant but lacks some specificity."
+arg335090,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks strong, relevant premises that directly support the conclusion. The premise that ""The child will understand more if he is scared to do the same mistake"" is somewhat vague and not logically connected to the conclusion that parents should use spanking as an option to discipline. The statement ""Actions speak louder than words"" is a general statement that does not directly contribute to the argument. Overall, the premises are largely irrelevant and disconnected from the conclusion, leading to a low relevance score."
+arg168807,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as ""William Farquhar had helped more citizens of Singapore than Raffles did"" and ""William Farquhar was more of a founder of Singapore than Raffles."" These premises directly support the conclusion that William Farquhar ought to be honored as the rightful founder of Singapore. However, the argument could have been strengthened by providing more specific examples or evidence to further solidify the relevance of the premises."
+arg219232,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 3
+Reason: The argument directly supports the conclusion that plastic water bottles should be banned for emergencies only by explaining that the high price of bottled water is not due to the water itself, but rather the various costs associated with bottling, packaging, shipping, marketing, retailing, and global transportation. This premise logically connects to the stance that plastic water bottles should only be used in emergencies, emphasizing the excessive costs and environmental impact associated with their production and distribution."
+12367,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 1
+
+Reason: The argument provided focuses on a technical issue related to Firefox's memory usage, which is not directly relevant to the stance that ""there's more browsers than the IE, Firefox is an animal."" The argument lacks a clear connection to the stance and the issue being discussed, making it largely irrelevant in the context of the debate forum."
+arg33226,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clear and logically connected premises that directly support the conclusion. The statement ""I wouldn't turn her in because she is my wife"" is emotional and subjective, not providing a strong rationale for the stance taken. The argument fails to establish a strong, relevant connection between the premises and the conclusion."
+14003,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Easy access to porn may be the reason there has been an 85 percent decline in rapes over the last 25 years"" directly supports the conclusion that ""no, porn is not wrong"" by providing a causal link between the two. This premise contributes significantly to the argument's overall coherence and relevance."
+12365,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 2
+
+Reason: The argument provided highlights the lack of ActiveX support in Firefox, making it unusable for certain tools like Windows VirtualEarth. This premise directly supports the conclusion that Firefox is limited compared to Internet Explorer. However, the argument could be strengthened by providing additional reasons or evidence to further solidify the stance."
+79734,is-porn-wrong,yes-porn-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument provided is mostly irrelevant to the issue of whether porn is wrong. The mention of wanting porn to be in 4-D with surround sound and special effects, along with the personal note of being a girl, does not contribute any relevant points or reasoning to support the stance that porn is wrong. The argument lacks any logical connection between the premises and the conclusion, making it low in local relevance."
+75146,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 1
+
+Reason: The argument provided is focused more on the emotional aspect of the issue rather than providing logical reasons directly supporting the conclusion. The statement about indirect murder and the potential contribution to society, while emotionally charged, does not provide a clear, direct link to the stance of being pro-life. Therefore, the argument lacks strong, relevant premises to support the conclusion, resulting in a low local relevance score."
+arg168771,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,no-it-is-raffles,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly address the issue of whether William Farquhar or Raffles should be honored as the rightful founder of Singapore. The mention of the Singapore Treaty and the parties involved does not establish a clear connection to the conclusion that Raffles should be honored. The argument lacks direct relevance to the main issue at hand."
+arg240623,christianity-or-atheism,atheism,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not have any clear premises that directly support the conclusion that there is no god. While the statement mentions science and the idea of religion being an excuse, these points are not elaborated on or connected logically to the conclusion. Therefore, the argument lacks relevant premises to support the stance of atheism."
+arg135637,tv-is-better-than-books,books,prompt38,3,"Final score: 2
+
+Reason: The argument provided mentions that the majority of television is awful, with the exception of Spongebob. This premise is somewhat relevant as it contrasts TV shows with books, implying that books are generally better. However, the connection between the quality of TV shows and the preference for books is not explicitly stated or logically connected. The argument lacks a strong, direct link between the premise and the conclusion, resulting in a medium level of local relevance."
+54763,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 3
+
+Reason: The premise provided directly supports the conclusion that ""Porn isn't inherently wrong"" by stating that it can't harm anyone who isn't involved by choice, thus contributing to the argument's main claim."
+arg561428,tv-is-better-than-books,tv,prompt38,3,"Final score: 2
+
+Reason: The argument provided highlights the contrast between obtaining information from TV quickly versus the time-consuming nature of acquiring information from books. While this premise does support the stance that TV is better than books in terms of efficiency, it lacks depth in addressing other potential factors that may contribute to the overall comparison between TV and books. The relevance is medium as it addresses a specific aspect of the debate but does not fully explore the broader implications."
+arg260899,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 3
+Reason: The premise provided directly supports the conclusion by highlighting the potential benefits of physical education when approached correctly. It contributes significantly to the argument's main claim, making it highly relevant."
+arg219261,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 2
+
+Reason: The premise that ""Water bottles can easily be made into long term fiber materials, like clothing or carpet"" is somewhat relevant as it provides a potential solution to the issue of banning plastic water bottles. However, the second part of the argument, ""It is easy to just fill cup with water and re use it,"" is less directly related to the conclusion and does not provide strong support for the stance of only using plastic water bottles for emergencies. Therefore, the argument overall has medium relevance."
+389,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 3
+
+Reason: The argument directly supports the conclusion that Firefox is better by highlighting how Firefox respects W3C internet standards while criticizing Internet Explorer for trying to force its own standards. This premise is logically connected to the stance that Firefox is superior due to its adherence to internet standards."
+arg33285,if-your-spouse-committed-murder-and-he-or-she-confided-in-you-would-you-turn-them-in,no,prompt38,3,"Final score: 2
+
+Reason: The argument provides relevant premises such as the fact that just because someone commits a crime, it doesn't make them a terrible person as people make mistakes. However, the connection between this premise and the conclusion that the spouse should not be turned in for murder is not as strong and direct as it could be. Therefore, the argument falls into the medium relevance category."
+1683,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly support the conclusion that ""pro-choice is the only constitutional way to go in the United States of America."" The second part of the argument, mentioning that people elsewhere in the world will do whatever they want, does not contribute to the relevance of the main claim. The argument lacks a clear connection between the premises and the conclusion, making it low in local relevance."
+14007,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 3
+
+Reason: The premise ""Porn isn't wrong, as long as you aren't doing it behind your partner's back"" directly supports the conclusion that ""Porn isn't wrong."" Additionally, the statement ""It's only degrading to the women who choose to pose"" also contributes to the argument by providing a specific reason why the stance is valid. Both premises are relevant and logically connected to the conclusion, making the argument highly relevant."
+arg37974,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks coherent premises that directly support the conclusion. The statement about kids being overweight and physical education helping is vague and not logically connected to the idea that physical education should be mandatory in schools. The argument also includes irrelevant and disrespectful language, detracting from the overall relevance."
+arg335030,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided only includes one premise, which is that some kids don't learn by spanking. While this premise does contribute to the stance of not using spanking as a disciplinary option, it does not directly support the conclusion that parents should not use spanking. Therefore, the relevance of the premise is low in the context of the argument."
+13279,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any relevant premises that directly support the conclusion that being pro-life is the right stance. The mention of a specific law in Nebraska related to abortion does not logically connect to the broader pro-life stance. The argument lacks coherent reasoning and relevant points to support the stance on the pro-life vs. pro-choice issue."
+arg596217,india-has-the-potential-to-lead-the-world,yes-for,prompt38,3,"Final score: 1
+
+Reason: The argument provided lacks clarity and coherence. The statement that ""many countries depend on scientists"" is vague and not directly related to India's potential to lead the world. Additionally, the mention of ""most of employees in every country is Indians"" lacks context and does not provide clear support for the stance that India has the potential to lead the world. Overall, the premises are largely irrelevant and disconnected from the conclusion."
+arg135702,tv-is-better-than-books,books,prompt38,3,"Final score: 1
+
+Reason: The argument provided is based on a general statement about the enduring value of books without offering specific reasons or evidence to directly support the conclusion that books are better than TV. The premise lacks specificity and logical connection to the stance taken, making it low in local relevance for the debate forum context."
+arg336179,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 3
+
+Reason: The premise that hitting a child could mentally scar them for life directly supports the conclusion that parents should not use spanking as a discipline method. Additionally, the argument that hitting a child could make them think hitting their kids is acceptable also contributes to the rejection of using spanking as a disciplinary option. Both premises are highly relevant and logically connected to the stance that parents should not use spanking."
+arg229484,christianity-or-atheism,atheism,prompt38,3,"Final score: 3
+Reason: The argument directly supports the conclusion by stating that even if there was proof of god's existence, there would be no proof that the god is Christian or not. This premise is logically connected to the stance of atheism, as it questions the specific attributes of a god that is often associated with Christianity. Therefore, the argument demonstrates high relevance in supporting the stance of atheism within the context of the debate forum."
+arg335091,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Parents shouldn't use spanking as an option to discipline it just makes the child get mad than to see what they did wrong"" directly supports the conclusion that parents shouldn't use spanking, as it highlights the negative impact it can have on the child's emotional response and understanding of their actions. This premise is logically connected to the stance against using spanking as a disciplinary method, making it highly relevant."
+arg231620,christianity-or-atheism,atheism,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any specific premises or reasons to support the conclusion that atheism is the preferred stance. The statement that the reasons are obvious and assumed to have been thoroughly fleshed out does not contribute any relevant information or logical support to the argument. Therefore, the argument lacks any relevant premises to justify the conclusion, resulting in a low relevance score."
+69016,pro-choice-vs-pro-life,pro-choice,prompt38,3,"Final score: 3
+
+Reason: The premise ""Who are we to judge what is right or wrong? Can we not just let people make decisions and live with the consequences?"" directly supports the conclusion that individuals should be allowed to make their own decisions regarding the pro-choice stance. It challenges the idea of imposing judgment on others and advocates for personal autonomy and acceptance of consequences, which are essential aspects of the pro-choice position. Therefore, this premise is highly relevant and contributes significantly to the argument's coherence and strength."
+arg336563,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 1
+
+Reason: The only premise provided in the argument is that the child can learn not to repeat a behavior because spanking hurts, based on the author's personal experience. This premise, while somewhat related to the conclusion that parents should use spanking as a discipline option, is weak and lacks depth. It does not provide a strong logical connection to support the stance that parents should use spanking. Therefore, the argument lacks strong, relevant premises to adequately support the conclusion."
+76359,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly support the stance of preferring Firefox over Internet Explorer based on its cute logo and extensions/add-ons. The mention of liking a website and suggesting another one does not contribute to the acceptance or rejection of the conclusion about browser preference. It is largely irrelevant to the main point being made."
+80510,gay-marriage-right-or-wrong,allowing-gay-marriage-is-right,prompt38,3,"Final score: 1
+Reason: The argument provided does not directly support the conclusion that allowing gay marriage is right. The mention of the Declaration of Independence and the rights it grants does not logically connect to the stance on gay marriage. Therefore, the relevance of the argument is low."
+arg240625,christianity-or-atheism,atheism,prompt38,3,"Final score: 1
+
+Reason: The argument provided is largely irrelevant to the issue of Christianity vs. atheism. It focuses on mocking Christians for attending church on Sundays, which does not contribute to a meaningful discussion or provide any relevant points regarding the stance of atheism. The argument lacks any logical connection or evidence to support the conclusion that atheism is a superior belief system."
+arg335129,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 2
+
+Reason: The premise that ""I don't think anybody would have liked to get spanked by their parents"" is somewhat relevant as it attempts to establish a connection between personal experiences and the argument against spanking. However, it is not directly linked to the conclusion that spanking shouldn't be an option for discipline. The relevance is medium as it contributes to the overall stance against spanking but lacks a clear logical connection to the conclusion."
+arg216634,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any relevant premises that directly support the conclusion that physical education should not be mandatory in schools. The statement about fat kids eating too much or growing does not logically connect to the stance against mandatory P.E. Therefore, the argument lacks local relevance."
+arg317750,tv-is-better-than-books,books,prompt38,3,"Final score: 1
+
+Reason: The argument provided is very poorly structured and lacks coherence. The spelling and grammar errors make it difficult to understand the intended points. The argument itself is weak and lacks clear premises that logically support the conclusion. There is a lack of clarity and depth in the reasoning presented. Overall, the argument is not logically sound and does not provide strong support for the stance that books are better than TV."
+71467,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 1
+
+Reason: The premise ""Most of the government sites in India is designed only for IE, so it is important to have IE in your computer"" is not directly relevant to the conclusion that ""there's more browsers than the IE, Firefox is an animal."" The argument does not provide a clear logical connection between the premise and the conclusion, leading to a low relevance score."
+arg334973,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 3
+Reason: The argument provides a clear stance that parents should use spanking as a last option to discipline their children. This premise directly supports the conclusion that spanking can be an acceptable form of discipline. The argument is logically connected and the premise is relevant in contributing to the acceptance of the conclusion."
+arg289787,christianity-or-atheism,christianity,prompt38,3,"Final score: 1
+
+Reason: The argument provided is mainly emotional and does not contain any logical premises that directly support the conclusion that ""Christianity is the best choice."" The statement ""Can't imagine life if I didn't believe in God. Actually I can, it would be hell"" is more of a personal belief and does not provide any substantial reasoning for why Christianity is preferred over atheism. As a result, the argument lacks relevant premises to support its stance, resulting in a low score for local relevance."
+arg236317,christianity-or-atheism,christianity,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any premises that directly contribute to the acceptance or rejection of the conclusion that ""Christianity is the preferred stance."" The argument is primarily emotional and does not provide any logical reasoning or evidence to support the stance. Therefore, it is deemed low in local relevance."
+76937,pro-choice-vs-pro-life,pro-life,prompt38,3,"Final score: 3
+
+Reason: The premise ""Keeping the law pro-choice is allowing women to murder their own unborn human child"" directly supports the conclusion that ""I choose life,"" as it presents a clear reason for the stance of being pro-life. The argument flows logically from the premise to the conclusion, making it highly relevant in the context of the debate forum."
+arg399268,tv-is-better-than-books,tv,prompt38,3,"Final score: 2
+Reason: The argument provided focuses on the convenience of watching TV through the ""Foxtel Go"" app on an iPad, which is somewhat related to the stance of preferring TV over books. However, the relevance of this premise is limited as it does not directly address the comparison between TV and books in terms of their benefits or drawbacks. Therefore, the argument lacks strong, direct support for the conclusion that TV is better than books, resulting in a medium relevance score."
+468,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 1
+
+Reason: The argument provided only mentions the user-made extensions in Firefox as a reason for its superiority, without further elaboration or direct connection to the conclusion. This premise is weak and lacks depth in explaining why Firefox wins based on this feature, resulting in low relevance."
+arg168779,william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore,yes-of-course,prompt38,3,"Final score: 3
+Reason: The premise that ""Farquhar was unjustly exiled by Raffles even though William had done a lot to help Singapore"" directly supports the conclusion that William Farquhar ought to be honored as the rightful founder of Singapore. It provides a clear reason for why Farquhar should be recognized despite his exile, making it highly relevant to the argument."
+65191,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not directly support the conclusion that ""Firefox is an animal."" The mention of Google Chrome being preferred and Firefox crashing does not contribute to the stance that Firefox is an animal. The argument lacks a clear connection between the premises and the conclusion, making it irrelevant in the context of the debate forum."
+arg644073,christianity-or-atheism,christianity,prompt38,3,"Final score: 3
+
+Reason: The premise that ""Christianity does offer hope in the world"" directly supports the conclusion that Christianity is beneficial. Additionally, the premise that ""Christianity does tell others to help the poor"" reinforces the positive aspects of Christianity, contributing to the overall argument. Both premises are logically connected to the conclusion, making the argument highly relevant."
+arg334968,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,no,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any premises that directly support the conclusion that parents should not use spanking as a discipline option. The statement about physical abuse causing fear in children and potentially leading to a stutter is not directly related to the stance against using spanking as a disciplinary measure. Thus, the argument lacks relevant premises to support the conclusion, resulting in a low score for local relevance."
+12592,evolution-vs-creation,creation,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any premises that directly support the conclusion that humans have not evolved since the beginning of recorded history. The statement is more of a bold claim without any evidence or logical reasoning to back it up. Therefore, the argument lacks relevant premises to support the stance on creationism in the evolution-vs-creation debate."
+arg230311,christianity-or-atheism,christianity,prompt38,3,"Final score: 1
+
+Reason: The argument provided is a statement of personal belief and faith, which does not offer any logical or direct support for the conclusion that Christianity is superior to atheism. It is more of a personal reflection rather than a structured argument with premises leading to a conclusion."
+65125,firefox-vs-internet-explorer,there-s-more-browsers-than-the-ie-firefox-is-an-animal,prompt38,3,"Final score: 2
+
+Reason: The argument provides some relevant points about Chrome being the fastest, safest, and open source like Firefox, but it does not directly address the stance that ""there's more browsers than the IE, Firefox is an animal."" The argument lacks direct relevance to the stance presented."
+arg525686,tv-is-better-than-books,tv,prompt38,3,"Final score: 1
+
+Reason: The argument provided is nonsensical and does not contain any relevant points or premises that support the conclusion that TV is better than books. It lacks any logical or coherent reasoning, making it irrelevant to the issue at hand."
+arg107445,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 1
+
+Reason: The argument provided only contains a single premise which states that physical education classes should be mandatory in schools to help with the problem of obesity. This premise is relevant as it directly supports the conclusion that PE classes should be obligatory. However, the argument lacks additional premises or evidence to strengthen the reasoning, making it a low relevance score."
+arg231770,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 1
+
+Reason: The argument provided is very weak in terms of local relevance. The statement ""i thik thier bad because i think ushould be free with out nobody telling u wat to do"" lacks any logical connection or direct support for the conclusion that school uniforms are bad. It is more of a personal opinion without any reasoning or evidence provided. Therefore, the argument is largely irrelevant and disconnected from the stance taken."
+arg108959,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument provided is very vague and lacks clear logical connections between the premises and the conclusion. The statement that ""India is a good adopter but a bad developer and leader should be a great developer"" does not provide any specific reasons or evidence to support the stance against India leading the world. The argument does not effectively contribute to the acceptance or rejection of the conclusion, leading to a low relevance score."
+arg213068,should-physical-education-be-mandatory-in-schools,yes,prompt38,3,"Final score: 3
+Reason: The premise ""How are we supposed to curb childhood obesity if we don't start at a young age?"" directly supports the conclusion that physical education should be mandatory in schools as it highlights the importance of starting healthy habits early in life to address the issue of childhood obesity."
+arg497712,tv-is-better-than-books,books,prompt38,3,"Final score: 1
+Reason: The argument provided does not directly support the conclusion that books are better than TV. The statement about books reducing electricity bills, while a positive aspect of books, does not logically connect to the stance that books are superior to TV. Therefore, the argument lacks relevance in supporting the given stance."
+arg376774,tv-is-better-than-books,tv,prompt38,3,"Final score: 1
+Reason: The argument provided only one premise, which is that ""TV is better because you can just explore the world while sitting on a couch."" This premise is very weak and vague in supporting the conclusion that TV is better than books. It lacks depth, logical connection, and specificity, making it largely irrelevant to the stance taken."
+arg219242,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 1
+Reason: The argument provided does not directly support the conclusion that banning water bottles will help the economy during a recession. The statement lacks a clear logical connection between the ban on water bottles and economic recovery. It is more of a vague and weak statement, making it irrelevant in the context of the debate forum."
+415,firefox-vs-internet-explorer,it-has-a-cute-logo-oh-and-extensions-err-add-ons,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any premises that directly support the conclusion that Firefox is a better browser than Internet Explorer. The statement is more of a sarcastic remark dismissing the idea that IE is a better browser, rather than providing logical reasons or evidence to support the stance. Therefore, the argument lacks relevant premises to support the conclusion, resulting in a low local relevance score."
+arg219250,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 2
+
+Reason: The argument that bottles can be reused directly supports the conclusion that banning plastic water bottles is not necessarily bad for the economy. However, this premise alone is not sufficient to fully address the economic implications of the ban, making the relevance medium."
+arg202607,should-physical-education-be-mandatory-in-schools,no,prompt38,3,"Final score: 1
+
+Reason: The premise provided in the argument, ""Besides just a few people apply physical exercises in their life's!"", does not directly contribute to the conclusion that physical education should not be mandatory in schools. It is a general statement about people's exercise habits and does not provide a clear logical link to the stance taken. Therefore, the relevance of this premise is low in supporting the argument's conclusion."
+arg219210,ban-plastic-water-bottles,yes-emergencies-only,prompt38,3,"Final score: 1
+
+Reason: The argument provided is a philosophical statement about the value of water compared to gold, which does not directly contribute to the stance or conclusion regarding the issue of banning plastic water bottles for emergencies only. The argument lacks specific relevance to the issue at hand, making it largely irrelevant in the context of the debate forum."
+arg336277,is-the-school-uniform-a-good-or-bad-idea,bad,prompt38,3,"Final score: 3
+Reason: The premise that ""kids lose their individuality and it doesn't feel comfortable"" directly supports the conclusion that school uniforms are a bad idea as it highlights a negative impact on students' sense of self and comfort. This premise is logically connected to the stance taken, making it highly relevant."
+70818,evolution-vs-creation,creation,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any premises that directly support the conclusion that creation is a more valid stance than evolution. The statement ""If evolution is real, find me someone/something that is half way"" does not logically or directly contribute to the argument for creationism. Therefore, the argument lacks local relevance."
+arg335089,human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline,yes,prompt38,3,"Final score: 1
+
+Reason: The argument provided only has one premise which is ""if they fear getting hit than they wont do it again."" This premise is quite weak and lacks depth or specificity. It does not provide a strong logical connection to the conclusion that parents should use spanking as a discipline option. Therefore, the argument is largely irrelevant and disconnected, leading to a low relevance score of 1."
+13993,is-porn-wrong,no-is-is-not,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not have a clear logical connection between the premise and the conclusion. The statement that ""As an abstract noun, it cannot be wrong"" does not directly support the stance that ""No porn is wrong."" The argument lacks a coherent explanation or reasoning to support the conclusion, making it irrelevant in the context of the debate forum."
+arg155750,india-has-the-potential-to-lead-the-world,no-against,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not contain any premises that contribute to the acceptance or rejection of the conclusion that India has the potential to lead the world. The statement ""stupid india they actually really suck. so, BOO INDIA BOO!"" is irrelevant, purely emotional, and does not provide any logical reasoning or evidence to support the stance against India's potential to lead the world."
+arg219268,ban-plastic-water-bottles,no-bad-for-the-economy,prompt38,3,"Final score: 1
+
+Reason: The premise ""Plastic is good light weight and a good for distributions"" is low relevance as it does not directly support the conclusion that banning plastic water bottles is not bad for the economy. The argument lacks specific reasoning or evidence to connect the premise to the stance, making it largely irrelevant in the context of the debate forum."
+arg317490,christianity-or-atheism,christianity,prompt38,3,"Final score: 3
+
+Reason: The argument provided directly supports the conclusion that the individual believes in Christianity based on their personal relationship with Christ. The premise is highly relevant as it serves as a direct reason for their stance on the issue."
+69708,gay-marriage-right-or-wrong,allowing-gay-marriage-is-wrong,prompt38,3,"Final score: 1
+
+Reason: The argument provided does not offer any relevant premises to support the conclusion that allowing gay marriage is wrong. The mention of AIDS as a reason is not logically connected to the stance on gay marriage, making the argument largely irrelevant in the context of the debate forum."

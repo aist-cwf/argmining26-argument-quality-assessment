@@ -1,0 +1,51 @@
+**Task**: Evaluate the quality of the global acceptability of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Global Acceptability** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Global Acceptability: An argumentation should be seen as globally acceptable if everyone from the expected target audience would accept both the consideration of the stated arguments within the discussion of the given issue and the way they are stated. Notice that you may see an argumentation as globally acceptable even though the stated arguments do not persuade you of the author’s stance.
+
+## Step-by-Step Instructions:
+1. Restate the debate context — Identify the issue and stance clearly.
+2. Identify the main claim — Summarize the author’s central conclusion in one sentence.
+3. Evaluate relevance — Check whether the argument directly relates to the issue and stance without digressions.
+4. Assess clarity and tone — Determine whether the argument is clearly stated, logically organized, and appropriately formal (avoidance of slang or emotional bias).
+5. Evaluate evidence and balance —
+    Are the claims supported by credible facts or reasoning?
+    Does the argument avoid overgeneralizations, bias, or unsupported assumptions?
+    Does it present a balanced and reasonable perspective?
+6. Make a global judgment — Based on the above factors, rate the global acceptability:
+    3 (High) — Clear, relevant, balanced, and broadly acceptable.
+    2 (Medium) — Somewhat acceptable but weakened by vagueness, poor evidence, or tone.
+    1 (Low) — Biased, unclear, or based on unsupported/controversial claims.
+    Then justify the score briefly (3–5 sentences) with a summary of strengths and weaknesses.
+
+***Examples:***
+- Argument: There's no reason at all why anyone could say IE is better. Firefox is proven to be safer, faster, and sleeker. You can customize it to look any way you want, and you can add any functionality you can think of. It even has a more original name!
+- Issue: firefox-vs-internet-explorer
+- Stance: it-has-a-cute-logo-oh-and-extensions-err-add-ons
+    - Reasoning:
+        1. Relevance — The argument directly compares Firefox and Internet Explorer, focusing on safety, speed, and customization, which are relevant points.
+        2. Clarity — The structure is clear and easy to follow, but the tone ("There's no reason at all") is dismissive and overly absolute.
+        3. Acceptability — While most users might agree Firefox has strengths, the subjective phrasing ("sleeker," "more original name") reduces acceptability among a broader audience.
+        4. Audience appeal — The argument assumes all readers share the same preferences (customization, aesthetics), which may not be universally true.    
+    - Final score: 2
+***Examples:***
+- Argument: It should be mandatory because being active and getting involved in sports, even through PE, helps children develop good habits later on in life. Plus, there's the benefit of working together as a team that doesn't always happen in other classes.
+- Issue: should-physical-education-be-mandatory-in-schools
+- Stance: yes
+    - Reasoning:
+        1. Relevance — The argument directly supports mandatory PE by focusing on health and teamwork, both central to the debate.
+        2. Clarity — It is concise, logically structured, and easy to understand.
+        3. Acceptability — The claims are widely recognized as valid (e.g., physical activity improves health, teamwork is beneficial), making it generally acceptable.
+        4. Audience appeal — The argument avoids controversial or extreme claims and uses balanced, inclusive language.
+    - Final score: 3
+    
+**Output Format**:
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

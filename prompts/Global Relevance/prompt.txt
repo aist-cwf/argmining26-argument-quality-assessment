@@ -1,0 +1,52 @@
+**Task**: Evaluate the quality of the global relevance of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Global Relevance** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Global Relevance: An argumentation should be seen as globally relevant if it contributes to the resolution of the given issue, i.e., if it provides arguments and/or other information that help to arrive at an ultimate conclusion regarding the discussed issue. You should be open to see an argumentation as relevant even if it does not your match your stance on the issue. Rather, the question is whether the provided arguments and information are worthy of being considered within the discussion of the issue.
+
+## Step-by-Step Instructions:
+1. Understand the issue — Identify the main topic or debate question and its general scope.
+2. Analyze the argument — Summarize the key claims, tone, and evidence types (factual, emotional, rhetorical).
+3. Assess contribution — Determine how much the argument contributes to the discussion: does it introduce new reasoning, expand perspectives, or help resolve the issue?
+4. Evaluate depth and focus — Check whether the argument is detailed, on-topic, and clearly focused on the issue rather than being vague or emotional.
+5. Check for mere opinion or off-topic content — Identify whether the statement is purely opinion-based, sarcastic, or irrelevant.
+6. Make a global relevance judgment —
+    Score 3 (High): Directly relevant, provides meaningful and focused contribution.
+    Score 2 (Medium): Somewhat relevant, contributes partially but lacks depth or clear logic.
+    Score 1 (Low): Largely irrelevant, vague, emotional, or dismissive.
+
+***Examples:***
+- Argument: India... where they have a whole class of oppressed people and huge wealth differences? And with a language that most of the world can't understand or doesn't want to? India's education quality is far below the West’s, and it’s the superpowers that control the world’s economy. I highly doubt India will ever lead the world—it should leave that to the superpowers.
+- Issue: india-has-the-potential-to-lead-the-world
+- Stance: no-against
+    - Reasoning:
+        1. Understand the Issue — The debate concerns whether India has the potential to lead the world, involving economic, political, and cultural considerations.
+        2. Analyze the Argument — The author argues against India’s global potential, citing inequality, language barriers, inferior education, and economic dominance by Western powers.
+        3. Assess Contribution — The argument raises relevant points (social disparity, education, economy), which contribute to understanding barriers to India’s global leadership. However, it lacks factual backing or depth.
+        4. Evaluate Depth & Focus — The argument is focused on the topic but remains surface-level. It identifies real issues but does not analyze them thoroughly or connect them causally to global leadership failure.
+        5. Check for Mere Opinion or Off-topic — While largely relevant, the argument uses subjective phrasing (“I highly doubt”) and lacks evidence, making it more opinion-driven than analytical.
+        6. Overall Judgment — The argument is moderately relevant, raising legitimate barriers but without evidence or elaboration. It contributes to the debate but without substantial depth.
+    - Final score: 2
+***Examples:***
+- Argument: PE should be compulsory because it keeps us fit and healthy. If you dislike sports, you can quit as an adult—but as a child, you need to study, play, and exercise. If you prefer to be lazy and lie on the couch all day, you’ll get sick and unfit. Besides, PE helps kids be better at teamwork.
+- Issue: should-physical-education-be-mandatory-in-schools
+- Stance: yes
+    - Reasoning:
+        1. Understand the Issue — The issue asks whether physical education (PE) should be mandatory for students, balancing fitness, education time, and personal freedom.
+        2. Analyze the Argument — The author gives several reasons for supporting PE: (1) physical health, (2) preventing laziness, (3) instilling teamwork.
+        3. Assess Contribution — The argument directly supports the stance by presenting multiple benefits that align with the debate’s key concerns (health, teamwork, development). It helps clarify why mandatory PE is justified.
+        4. Evaluate Depth & Focus — The reasoning is coherent and fully focused on the topic. It presents cause-and-effect logic (exercise → health benefits; teamwork → social skills). The argument is structured and avoids irrelevant tangents.
+        5. Check for Mere Opinion or Off-topic — The claims are reasoned and can be discussed factually; they are not mere opinion or emotion-based. The argument stays relevant throughout.
+        6. Overall Judgment — The argument is highly relevant and contributes meaningfully to the issue. It helps advance the debate by providing structured reasoning and multiple valid supporting points.
+    - Final score: 3
+    
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

@@ -1,0 +1,53 @@
+**Task**: Evaluate the quality of the Local Relevance of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Local Relevance** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Local Relevance: A premise of an argument should be seen as relevant if it contributes to the acceptance or rejection of the argument’s conclusion, i.e., if you think it is worthy of being considered as a reason, evidence, or similar regarding the conclusion.
+If you identify more than one premise in the comment, try to adequately weight the relevance of each premise when judging about their “aggregate” relevance—unless there are particular premises that dominate your view of the author’s argumentation. You should be open to see a premise as relevant even if it does not match your own stance on the issue.
+
+## Step-by-Step Instructions:
+1. Identify the conclusion — Determine the main claim that the argument is trying to prove or support.
+2. List the premises — Extract all key statements that serve as reasons or evidence for the conclusion.
+3. Evaluate the relevance of each premise — For each premise, judge how directly and logically it supports the conclusion:
+    ★ High relevance — Directly supports the conclusion.
+    ☆ Medium relevance — Somewhat related, but weak or vague.
+    – Low relevance — Irrelevant, rhetorical, or purely emotional.
+4. Determine the dominant premise — Identify which premise (or premises) provides the strongest, most direct support for the conclusion.
+5. Make a global judgment —
+    Score 3 (High) — Most premises are directly relevant and logically connected to the conclusion.
+    Score 2 (Medium) — Premises are somewhat relevant but incomplete, vague, or not strongly linked.
+    Score 1 (Low) — Premises are largely irrelevant, disconnected, or purely rhetorical.
+
+***Examples:***
+- Argument: I think it would be better fatherless. I have never had a father in my life. If you have a lousy father you will be taught to be lousy just like him. Parents are supposed to set examples for their kids, not be lazy. What’s the point of having a bum for a father your whole life? You are not going to learn anything from him, so why keep him? A mother can raise a son the same as a father can—at least my mother did.
+- Issue: is-it-better-to-have-a-lousy-father-or-to-be-fatherless
+- Stance: fatherless
+    - Reasoning:
+        1. Conclusion — It is better to be fatherless than to have a lousy father.
+        2. Premises — (1) A lousy father teaches bad behavior; (2) Parents should set good examples; (3) A father who fails at this is useless; (4) A mother can raise children equally well.
+        3. Relevance Analysis — Premise (1) directly supports the conclusion by giving a clear causal link (high relevance). Premises (2) and (4) are moderately relevant because they reinforce the idea but less specifically. The rhetorical parts express emotion but do not detract from the logic.
+        4. Dominant Premise — “If you have a lousy father, you will be taught to be lousy just like him,” which directly connects the premise to the conclusion.
+        5. Overall Judgment — Multiple premises logically and directly support the conclusion; the main causal premise is strong, making the argument highly relevant.
+    - Final score: 3
+***Examples:***
+- Argument: India has strong military neighbors (China and Pakistan). India has bad relations with Pakistan due to territorial disputes and four wars. Relations with China are tense due to border issues and India’s interference in Pakistan. Pakistan and China have long-term cooperation (e.g., Pak-China Economic Corridor, Gwadar Mega Oil City).
+- Issue: india-has-the-potential-to-lead-the-world
+- Stance: no-against
+    - Reasoning:
+        1. Conclusion — India cannot lead the world because its regional conflicts hinder its potential.
+        2. Premises — (1) India has strong, hostile neighbors; (2) It has long-standing conflicts with Pakistan; (3) Relations with China are tense; (4) China-Pakistan alliances disadvantage India.
+        3. Relevance Analysis — Premises (2) and (3) are relevant because they identify external geopolitical barriers to India’s leadership potential. Premises (1) and (4) are somewhat relevant but indirect, describing context rather than direct limitation.
+        4. Dominant Premise — Premise (3) (tense relations with China) directly links a major global rival to India’s inability to lead, making it the strongest.
+        5. Overall Judgment — The premises are partially relevant; they highlight regional issues but do not fully prove global incapacity. Thus, medium relevance.
+    - Final score: 2
+    
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

@@ -1,0 +1,49 @@
+**Task**: Evaluate the quality of the Local Acceptability of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Local Acceptability** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Local Acceptability: A premise of an argument should be seen as acceptable if it is worthy of being believed, i.e., if you rationally think it is true or if you see no reason for not believing that it may be true.
+
+## Step-by-Step Instructions:
+1. Identify the conclusion of the argument.
+2. Identify and list all premises in the argument.
+3. Evaluate each premise for acceptability:
+    - (★ high acceptability) 
+    - (☆ medium acceptability)
+    - (– low acceptability)
+4. Determine the dominant premise that forms the core justification for the argument.
+5. Assign a Final score: [1/2/3] based on the dominant premise's acceptability.
+
+***Examples:***
+- Argument:
+I vote "Wrong". It goes against human nature and, as other fellow voters have mentioned, the definition of "Marriage". <br/> And you can't exclude religion from this argument, because that’s what happened when people don't have faith or belief in any religion. Religion is there to act as guidelines to what is right and what is wrong. Religion is a way of life. Without it, we're lost.
+- Issue: gay-marriage-right-or-wrong
+- Stance: allowing-gay-marriage-is-wrong
+    - Conclusion: Allowing gay marriage is wrong.
+    - Premise:
+        - Gay marriage goes against human nature.
+        - It contradicts the definition of marriage.
+        - Religion provides moral guidance, and without it, society loses its sense of right and wrong.
+    - Reason: These premises rely heavily on subjective, controversial, or highly debated assumptions. For example, the idea that homosexuality goes against “human nature” is not a universally accepted view and is often challenged. The appeal to religious authority assumes the primacy of religion in defining morality, which is not shared by all. Therefore, the premises—especially the dominant one about religion being necessary to define right and wrong—lack universal acceptability.
+    - Final score: 1
+***Examples:***
+- Argument: In New York City alone, the transportation of bottled water from western Europe released an estimated 3,800 tons of global warming pollution into the atmosphere. In California, 18 million gallons of bottled water were shipped in from Fiji in 2006, producing about 2,500 tons of global warming pollution.
+- Issue: ban-plastic-water-bottles
+- Stance: yes-emergencies-only
+    - Conclusion:  Bottled water should be banned except in emergencies.
+    - Premise: 
+        - Shipping bottled water from distant locations releases significant amounts of global warming pollution.
+        - Example data: 3,800 tons of pollution from Europe to NYC; 2,500 tons from Fiji to California.
+    - Reason: These premises are based on verifiable, quantitative data about carbon emissions caused by the transportation of bottled water. The estimates are credible and illustrate a concrete environmental impact. The claims are grounded in observable facts and do not rely on controversial or speculative assumptions. As such, they are highly acceptable to a rational audience concerned with climate change.
+    - Final score: 3
+
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

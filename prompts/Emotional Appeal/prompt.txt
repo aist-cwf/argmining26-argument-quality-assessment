@@ -1,0 +1,58 @@
+**Task**: Evaluate the quality of the emotional appeal of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Emotional Appeal** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Emotional Appeal: An argumentation should be seen as successful in making an emotional appeal if it
+conveys arguments and other information in a way that creates emotions, which make the target audience
+more open to the author’s arguments. It should be seen as not successful if rather the opposite holds.
+Notice that you should not judge about the persuasive effect of the author’s argumentation, but you should
+decide whether the argumentation makes the target audience willing/unwilling to be persuaded by the
+author (or to agree/disagree with the author) in principle—or neither.
+
+## Step-by-Step Instructions:
+    1. Scan for emotional content
+        Identify emotionally charged words, phrases, or sentences.
+        Highlight positive, negative, or mixed emotions (e.g., pride, anger, empathy, frustration, admiration).
+        Note the overall tone (e.g., hopeful, defiant, compassionate, dismissive).
+    2. Classify emotional signals
+        Determine whether the emotions expressed are primarily positive, negative, or mixed.
+        Assess the intensity of emotion (weak, moderate, strong).
+        Evaluate whether the emotional tone supports or detracts from the argument’s persuasiveness.
+    3. Assess emotional effect on openness
+        Analyze how the emotional tone affects audience receptiveness:
+            Does it engage empathy and moral resonance, encouraging openness?
+            Or does it alienate and provoke resistance?
+        Rate the emotional appeal accordingly:
+            3 (High) → Strong, authentic emotions that enhance persuasion and empathy. 
+            2 (Medium) → Some emotional engagement, but moderate in strength or mixed in effect.
+            1 (Low) → Emotionally flat, hostile, or alienating, reducing openness.
+        Justify your score with a concise explanation of the overall emotional impact.
+
+***Examples:***
+- Argument: It is better to help yourself before you can help others. For instance, if you don't have your life together, how are you going to help someone else with theirs? If you're still living at home with your mother and don't have a job, and want to help out by giving to an organization, you couldn't do it. So basically you have to help yourself before you can help others.
+- Issue: personal-pursuit-or-advancing-the-common-good
+- Stance: personal-pursuit
+    - Reasoning:
+        1. Scan for emotional content — The argument contains mildly emotional phrases (“don’t have your life together,” “couldn’t do it”) reflecting frustration or realism, but it avoids exaggeration or emotional extremes.
+        2. Classify emotional signals — The tone is pragmatic and slightly negative but more instructive than emotional. The emotional intensity is moderate.
+        3. Assess emotional effect on openness — The argument may resonate with readers who value self-reliance, but it lacks deep emotional engagement or empathy. Its emotional tone is neutral to slightly persuasive but not alienating.
+    - Final score: 2
+***Examples:***
+- Argument: EVERYONE, regardless of sexual orientation, has the right to be miserable. I say let gay people know the joys of divorce, splitting of assets, custody, alimony, child support, the whole nine yards! In fact, make civil unions illegal; it makes it too easy to 'walk away' from a relationship and encourages roommates to be 'couples' to help a buddy out with benefits. Civil unions, gone. Gay marriage, IN!
+- Issue: gay-marriage-right-or-wrong
+- Stance: allowing-gay-marriage-is-right
+    - Reasoning:
+        1. Scan for emotional content — The text uses humor and sarcasm (“the joys of divorce,” “whole nine yards”) to engage readers emotionally. The tone is lively, ironic, and full of playful exaggeration.
+        2. Classify emotional signals — The emotion is positive and engaging, using wit rather than anger or hostility. It conveys acceptance through humor and empathy for equality. The intensity is strong but controlled.
+        3. Assess emotional effect on openness — The humor disarms opposition and fosters receptivity. It transforms a potentially divisive issue into an inclusive, relatable argument, increasing empathy and engagement.
+    - Final score: 3
+    
+**Output Format**:
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

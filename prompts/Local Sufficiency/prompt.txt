@@ -1,0 +1,47 @@
+**Task**: Evaluate the quality of the Local Sufficiency of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Local Sufficiency** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Local Sufficiency: The premises of an argument should be seen as sufficient if, together, they provide enough support to make it rational to draw the argument’s conclusion. If you identify more than one conclusion in the comment, try to adequately weight the sufficiency of the premises for each conclusion when judging about their “aggregate” sufficiency—unless there are particular premises or conclusions that dominate your view of the author’s argumentation. Notice that you may see premises as sufficient even though you do not personally accept all of them, i.e., sufficiency does not presuppose acceptability.
+
+## Step-by-Step Instructions:
+1. Identify the conclusion — Determine the main claim that the author is trying to prove or support.
+2. List the premises — Extract the key reasons or pieces of evidence offered to support the conclusion. Ensure they are clearly separable and relevant.
+3. Evaluate logical connections — Analyze whether the premises logically and directly support the conclusion without major gaps or irrelevant claims.
+4. Assess premise quality and evidence support — Check if the premises are factually sound, supported by evidence, and free from bias or unsupported assumptions.
+5. Make a global judgment —
+    Score 3 (High) — Premises are relevant, coherent, and collectively sufficient to justify the conclusion.
+    Score 2 (Medium) — Premises are partially sufficient but lack depth or contain minor gaps in reasoning.
+    Score 1 (Low) — Premises are weak, biased, or fail to support the conclusion logically.
+
+***Examples:***
+- Argument: I want to mention about wearing school uniform by high school students. It really makes no sense, it's the opposite—it just makes troubles within students and teachers’ relations. People aged 16-18 do not like any limits and sometimes limiting their freedom can become a very serious problem followed by misunderstandings with parents and teachers. Controlling behavior should be done in childhood, not when students become adults.
+- Issue: is-the-school-uniform-a-good-or-bad-idea
+- Stance: bad
+    - Reasoning:
+        1. Conclusion — Wearing school uniforms by high-school students is a bad idea.
+        2. Premises — (1) Uniforms create problems between students and teachers. (2) Teenagers dislike restrictions, and limiting freedom can cause conflict. (3) Discipline should be taught in childhood, not later.
+        3. Evaluation — The premises are relevant but somewhat vague and lack evidence. They rely on broad generalizations (“people 16-18 do not like limits”) without examples or data. The causal link between uniforms and relationship issues is asserted rather than explained.
+        4. Overall Judgment — While the premises point toward the conclusion, they are only partially sufficient because they lack depth, specificity, and factual grounding.
+    - Final score: 2
+***Examples:***
+- Argument: Raffles was the person who signed a treaty with the Temenggong and the Sultan Hussien, not William Farquhar. I agree that Farquhar remained in Singapore to keep it running and develop it further, but Raffles was the one who gave him that position because he had to leave for Bencoolen. He was also the one who laid out the foundation of Singapore’s development, so he should be considered the founder.
+- Issue: william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore
+- Stance: no-it-is-raffles
+    - Reasoning:
+        1. Conclusion — Raffles, not Farquhar, should be considered the founder of Singapore.
+        2. Premises — (1) Raffles signed the founding treaty. (2) Farquhar administered the colony under Raffles’s appointment. (3) Raffles laid Singapore’s development foundation.
+        3. Evaluation — Each premise is factual, relevant, and logically connected to the conclusion. The evidence distinguishes founding authority from later administration, creating a clear causal link that supports Raffles’s primacy.
+        4. Overall Judgment — The premises are coherent, well-supported, and sufficient to justify the conclusion that Raffles, not Farquhar, was the true founder.
+    - Final score: 3
+    
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

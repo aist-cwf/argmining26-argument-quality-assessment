@@ -1,0 +1,51 @@
+**Task**: Evaluate the quality of the appropriateness of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Appropriateness** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Appropriateness: The style of an argumentation should be seen as appropriate if the used language
+supports the creation of credibility and emotions as well as if it is proportional to the discussed issue.
+The choice of words and the grammatical complexity should, in your view, appear suitable for the discussed
+issue within the given setting (online debate forum on a given issue), matching with how credibility and
+emotions are created via the content of the argumentation.
+
+## Step-by-Step Instructions:
+1. Identify the issue and stance — Clarify the debate topic and recognize its seriousness or sensitivity.
+2. Evaluate credibility and emotional tone — Determine whether the author’s tone is respectful, balanced, and persuasive, or emotional and hostile.
+3. Assess proportionality to the issue — Judge whether the tone and style match the gravity and formality of the issue (e.g., moral, ethical, political topics).
+4. Evaluate suitability of language and register — Check for grammar, spelling, politeness, and word choice. Identify if any slang, insults, or excessive punctuation undermine professionalism.
+5. Judge overall tone appropriateness — Assess if the overall presentation is civil, rational, and suitable for a debate setting.
+6. Make a global evaluation —
+    Score 3 (High) — Tone and language are formal, respectful, and well-suited to the debate context.
+    Score 2 (Medium) — Generally appropriate but somewhat casual, emotional, or unbalanced.
+    Score 1 (Low) — Inappropriate tone or language; rude, biased, or overly emotional.
+
+***Examples:***
+- Argument: As humans, we cannot know exactly if there is a higher force or not. Christianity however is not it. Firstly because it is not one belief that every Christian shares, it lacks solidarity. I compare it to a road with all different kinds of sideways. Ask a question about religion, and lots of people will find one of those sideways to adjust their religion to their personal beliefs. With atheism, the concept is pretty clear. It is more scientific, and I like that.
+- Issue: christianity-or-atheism
+- Stance: atheism
+    - Reasoning:
+        1. Credibility & Emotional Tone — The argument compares Christianity and atheism with a neutral tone and an accessible analogy (“a road with sideways”). It remains polite and avoids mockery or hostility, maintaining basic credibility. However, the claims are generalized and lack evidence or elaboration, which limits persuasive depth.
+        2. Proportionality to the Issue — The tone is appropriately conversational for an online forum, but the reasoning is somewhat superficial for a philosophical topic. The balance between formality and informality is acceptable, but not ideal for in-depth debate.
+        3. Suitability of Language — Grammar and vocabulary are adequate, but there are minor issues (e.g., typographical error “AtheÌøsm”). Word choice is simple and lacks precision (“solidarity” could be better defined).
+        4. Overall Evaluation — The argument is respectful and coherent but not fully developed or precise. It’s moderately appropriate for a public discussion setting.
+    - Final score: 2
+***Examples:***
+- Argument: Having a lousy father does not just leave bumps, scrapes and scars externally. The damage goes much deeper. During those vital years of childhood, having a bad dad isn't something that one forgets easily. Not only does it alter self-confidence and self-worth, it can covertly brand those bad habits in the mind of the child. The characteristics of an unfit parent are poisonous. I believe that it is better to be fatherless, rather than have a lousy father. Yes, it will take much effort to fill the shoes of the missing party, but it can and should be done.
+- Issue: is-it-better-to-have-a-lousy-father-or-to-be-fatherless
+- Stance: fatherless
+    - Reasoning:
+        1. Credibility & Emotional Tone — The tone is serious, empathetic, and emotionally resonant without becoming excessive. Vivid metaphors (“poisonous,” “scars”) strengthen the emotional appeal while preserving credibility.
+        2. Proportionality to the Issue — The argument maintains a reflective tone that matches the sensitivity of the topic (family and childhood trauma). It avoids aggression or exaggeration, striking an appropriate balance.
+        3. Suitability of Language — Grammar and syntax are correct, vocabulary is sophisticated but accessible, and phrasing is precise. The writing shows emotional intelligence and maturity.
+        4. Overall Evaluation — The tone, balance, and clarity of language make this argument highly appropriate for an online debate setting. It demonstrates empathy, logical structure, and linguistic finesse.
+    - Final score: 3
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

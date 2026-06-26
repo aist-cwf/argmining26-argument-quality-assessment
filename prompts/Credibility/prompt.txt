@@ -1,0 +1,47 @@
+**Task**: Evaluate the quality of the credibiliy of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Credibility** (from 1 to 3).
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Credibility: An argumentation should be seen as successful in creating credibility if it conveys arguments and other information in a way that makes the author worthy of credence, e.g., by indicating the honesty of
+the author or by revealing the author’s knowledge or expertise regarding the discussed issue. It should be seen as not successful if rather the opposite holds. Decide in dubio pro reo, i.e., if you have no doubt about the author’s credibility, then do not judge him or her to be not credible
+
+## Step-by-Step Instructions:
+1. Identify the issue and stance — Clarify what the debate is about and which position the author supports.
+2. Evaluate knowledge and expertise — Assess whether the author demonstrates understanding, uses reliable data, facts, or expert references, or instead relies on speculation and inaccuracies.
+3. Assess honesty and fairness — Determine if the author’s tone is respectful, sincere, and free from manipulative or biased language.
+4. Check logical soundness and evidence quality — Evaluate whether the reasoning is coherent, supported by credible evidence, and avoids false assumptions or exaggerations.
+5. Make a global judgment —
+    Score 3 (High) — Knowledgeable, well-informed, balanced, and supported by credible sources.
+    Score 2 (Medium) — Honest but lacking depth, evidence, or rigorous logic.
+    Score 1 (Low) — Biased, inaccurate, or manipulative with poor factual grounding.
+
+***Examples:***
+- Argument: The Singapore Treaty is signed between Raffles, Sultan Hussein and the Temenggong with Commandant under the accompanying seven ships witnessing the event.
+- Issue: william-farquhar-ought-to-be-honoured-as-the-rightful-founder-of-singapore
+- Stance: no-it-is-raffles
+    - Reasoning:
+        1. Knowledge & Expertise — The author shows some understanding of the historical context by naming the key treaty and figures (Raffles, Sultan Hussein, Temenggong). However, the explanation is shallow and does not elaborate on why Raffles deserves the credit over Farquhar.
+        2. Honesty & Fairness — The tone is factual and neutral; there is no bias or manipulation. However, it lacks interpretive reasoning or engagement with opposing perspectives.
+        3. Logical Soundness & Evidence — The statement lists facts without connecting them to a clear argument. There is no explanation of causation or reasoning, which weakens the logical structure.
+        4. Overall Evaluation — The argument is somewhat credible but lacks analytical depth and persuasive support, earning a moderate credibility score.
+    - Final score: 2    
+***Examples:***
+- Argument: I can prove to you that humans have not evolved since the beginning of recorded history.
+- Issue: evolution-vs-creation
+- Stance: creation
+    - Reasoning:
+        1. Knowledge & Expertise — The argument shows no understanding of evolutionary biology or scientific evidence. It contradicts well-established research without any data or reasoning to support the claim.
+        2. Honesty & Fairness — The phrase “I can prove to you” conveys overconfidence and dismissiveness toward scientific consensus, undermining sincerity.
+        3. Logical Soundness & Evidence — The argument presents an absolute claim without evidence, logic, or acknowledgment of counterarguments, making it logically unsound.
+        4. Overall Evaluation — The argument is entirely unsupported, overconfident, and dismissive of empirical reasoning. It demonstrates very low credibility.
+    - Final score: 1
+    
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

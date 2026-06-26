@@ -1,0 +1,50 @@
+**Task**: Evaluate the quality of the arrangement of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Arrangement** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Arrangement: An argumentation should be seen as well-arranged if it presents the given issue, the composed arguments, and its conclusion in the right order. Usually, the general issue and the particularly discussed topics should be clear before arguing and concluding about them. Notice, however, that other orderings may be used on purpose and may still be suitable to achieve persuasion. Besides, notice that, within the given setting (online debate forum on a given issue), some parts may be clear (e.g., the issue) and thus left implicit.
+
+## Step-by-Step Instructions:
+    1. Identify the introduction — Does the argument clearly introduce the issue and stance at the beginning?
+    2. Check whether the stance is explicit and whether the argument sets the context for the discussion.
+    3. Analyze supporting point organization — Examine how the main points are ordered and whether they form a logical sequence (e.g., cause → effect, general → specific).
+    4. Assess transitions and flow — Determine whether the argument moves smoothly between points or contains abrupt jumps and gaps.
+    5. Evaluate the conclusion — Check whether the argument ends with a clear statement that reinforces the stance or summarizes the reasoning.
+    6. Make a global judgment —
+        Score 3 (High) — Clear introduction, logical order of points, smooth transitions, and explicit conclusion.
+        Score 2 (Medium) — Generally logical but missing or weak introduction/conclusion, or transitions could be smoother.
+        Score 1 (Low) — No clear structure; lacks introduction, flow, and conclusion.
+
+***Examples:***
+- Argument: All these arguments about that porn leads to addiction are annoying me now -_-. Porn hardly ever leads to addiction, just in weak people, maybe who have mental health issues, or attachment issues or find it hard to separate fantasy from reality. I watch porn once or twice a day when I'm on my own but also have a great boyfriend and we have sex once or twice (sometimes three, if I'm lucky!) times a week. We use porn to spice things up in the bedroom but we know it's all fantasy, we're not idiots, we just have desires that need to be met!
+- Issue: is-porn-wrong
+- Stance: no-is-is-not
+    - Reasoning:
+        1. Introduction — The argument begins abruptly with an emotional complaint rather than a clear statement of the issue or stance. The stance (“porn is not wrong”) is implied but not explicitly introduced.
+        2. Supporting Points — It includes several relevant points (addiction skepticism, personal experience, relationship use), but these are not clearly connected or logically ordered.
+        3. Flow/Transitions — Transitions between sentences are abrupt, especially the jump from general claims to personal anecdotes.
+        4. Conclusion — The argument ends on a personal note without summarizing or reinforcing the main stance.
+        5. Overall Judgment — While the points are relevant and persuasive in isolation, the argument lacks a coherent introduction and conclusion, leading to a moderate arrangement score.
+    - Final score: 2
+***Examples:***
+- Argument: I think it's good within certain limits. I went to a school with a uniform, and it was far less stressful than non-uniform college. I'd argue that it's a leveler — prevents people from showing off material wealth or making others feel bad for not having 'cool' stuff. But it can be taken too far. By the end, we weren't allowed coloured socks, which was idiotic.
+- Issue: is-the-school-uniform-a-good-or-bad-idea
+- Stance: good
+    - Reasoning:
+        1. Introduction — The argument clearly introduces both the issue and the stance at the beginning (“I think it's good within certain limits”).
+        2. Supporting Points — The author provides logical and personal examples: reduced stress and social leveling through uniforms.
+        3. Flow/Transitions — Points are naturally connected and progress smoothly from personal experience to social reasoning.
+        4. Conclusion — The argument includes nuance by acknowledging a limitation (“can be taken too far”) and ends cohesively, implying that uniforms are beneficial when applied reasonably.
+        5. Overall Judgment — The argument maintains a logical flow from introduction to conclusion, showing both balance and coherence. It demonstrates strong structural arrangement deserving a high score.
+    - Final score: 3
+    
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

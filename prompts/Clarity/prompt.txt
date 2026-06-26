@@ -1,0 +1,51 @@
+**Task**: Evaluate the quality of the clarity of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Clarity** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Clarity: The style of an argumentation should be seen as clear if it uses gramatically correct and widely unambiguous language as well as if it avoids unnecessary complexity and deviation from the discussed issue. The used language should make it easy for you to understand without doubts what the author argues for and how.
+
+## Step-by-Step Instructions:
+    1. Restate the debate context — Identify the issue and stance to ensure understanding of the topic.
+    2. Assess general understandability — Judge whether the argument is overall easy to comprehend and stays on topic.
+    3. Evaluate grammar and fluency — Check for grammatical errors, abrupt phrasing, and sentence smoothness.
+    4. Assess vocabulary and precision — Determine whether the language is precise, free of vague expressions, and appropriate in tone.
+    5. Evaluate structure and logical flow — Analyze whether sentences and ideas connect logically, transitions are smooth, and the argument remains focused.
+    6. Make a global clarity judgment —
+        Score 3 (High Clarity): Argument is grammatically correct, fluent, precise, and logically structured.
+        Score 2 (Medium Clarity): Argument is understandable but has minor grammar, structure, or precision issues.
+        Score 1 (Low Clarity): Argument is incoherent, off-topic, or poorly structured.
+
+
+***Examples:***
+- Argument:
+Its better to have a lousy father then not have one at all. Even if you have a lousy father you can still learn from him. You can tell yourself, 'I'm not going to be like him, I'm going to be better.' Even if you have a lousy father his going to love you no matter what.
+- Issue: is-it-better-to-have-a-lousy-father-or-to-be-fatherless
+- Stance: lousy-father
+    - Reasoning:
+        1. Grammar & Fluency — Mostly correct but includes minor errors ("its"→"it's", "his"→"he’s"), which reduce polish and flow.
+        2. Vocabulary & Precision — Wording is clear but slightly vague ("lousy father" is undefined; "love you no matter what" is an assumption).
+        3. Structure & Focus — Argument stays on topic yet could benefit from smoother organization and transitions between ideas.
+        4. Overall Judgment — Understandable and coherent, but minor grammatical and structural flaws limit full clarity.
+    - Final score: 2
+***Examples:***
+- Argument: I think that personal pursuit is more important because in order to help others you have to help yourself first. At the time it may seem selfish but once you get to a point where you are good at what you’re doing, then you can help others do the same. So not only are you helping yourself but you are also helping others
+- Issue: personal-pursuit-or-advancing-the-common-good
+- Stance: personal-pursuit
+    - Reasoning:
+        1. Grammar & Fluency — Sentences are grammatically correct, fluent, and naturally phrased.
+        2. Vocabulary & Precision — Language is precise and unambiguous; no vague terms or redundancy.
+        3. Structure & Focus — The argument follows a logical sequence, staying fully focused on the main issue.
+        4. Overall Judgment — The reasoning is coherent and easy to follow, with excellent readability and flow.   
+    - Final score: 3
+---
+
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...

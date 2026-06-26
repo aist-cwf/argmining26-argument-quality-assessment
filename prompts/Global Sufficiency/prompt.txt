@@ -1,0 +1,52 @@
+**Task**: Evaluate the quality of the global sufficiency of the given argument in the context of a debate forum. The input includes an issue, a stance, and a corresponding argument. Your goal is to think step-by-step about the structural flow of the argumentation and assign a quality score for **Global Sufficiency** (from 1 to 3).
+
+---
+
+**Input**  
+- **Issue**: {issue}
+- **Stance**: {stance}
+- **Argument**: "{argument}"
+
+Definition of Global Sufficiency: An argumentation should be seen as globally sufficient if it adequately rebuts those counter-arguments to its conclusion that can be anticipated. Notice that it is not generally clear which and how many counter-arguments can be anticipated. There may be cases where it is infeasible to rebut all such objections. Please judge about global sufficiency according to whether all main objections of an argumentation that you see are rebutted.
+
+## Step-by-Step Instructions:
+1. Identify the main claim or conclusion — Determine the central argument or position that the author is trying to prove.
+2. List the key supporting reasons (premises) — Summarize the main reasons or evidence that support the claim.
+3. Anticipate major counter-arguments — Think of 2–4 strong objections that a reasonable opponent might raise against the conclusion.
+4. Check rebuttal coverage — For each anticipated counter-argument, assess whether the argument addresses it:
+    ✅ Fully addressed
+    ⚠️ Partially addressed
+    ❌ Ignored
+5. Evaluate reasoning depth and completeness — Consider whether the argument’s responses (if any) are logical, specific, and persuasive, or whether they are superficial or missing.
+6. Make a global sufficiency judgment —
+    Score 3 (High) — The argument anticipates and effectively rebuts major foreseeable objections.
+    Score 2 (Medium) — The argument addresses some counter-arguments but omits or weakly handles others.
+    Score 1 (Low) — The argument ignores or fails to engage with the most obvious objections.
+
+***Examples:***
+- Argument: Yes, because that way the child can learn not to do it again because it really hurt, and I know this from experience.
+- Issue: human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline
+- Stance: yes
+    - Reasoning:
+        1. Main Claim — Spanking is effective because it causes pain that teaches children not to repeat bad behavior.
+        2. Supporting Reasons — The sole justification is personal experience (“I know this from experience”).
+        3. Anticipated Counter-Arguments — (1) Spanking may cause emotional or physical harm; (2) Non-physical methods can teach discipline; (3) Pain-based discipline may instill fear, not respect; (4) Individual experience is not general evidence.
+        4. Rebuttal Coverage — None of these counter-arguments are addressed or even acknowledged. The reasoning is anecdotal and lacks any engagement with ethical, psychological, or empirical perspectives.
+        5. Overall Judgment — Because the argument ignores all foreseeable objections and relies only on personal belief, its global sufficiency is low.
+    - Final score: 1
+***Examples:***
+- Argument: Nope. I believe it shouldn’t be done just to discipline a child. Parents could just scold their child so they would stop what they are doing wrong. Hitting is not really a solution because aside from hurting a child emotionally, it also hurts them physically. Kids wouldn’t learn respect for their parents; they would only learn to be scared.
+- Issue: human-growth-and-development-should-parents-use-spanking-as-an-option-to-discipline
+- Stance: no
+    - Reasoning:
+        1. Main Claim — Parents should not use spanking as a disciplinary method.
+        2. Supporting Reasons — (1) It causes emotional and physical harm; (2) It creates fear instead of respect; (3) It fails to teach genuine moral understanding.
+        3. Anticipated Counter-Arguments — (1) Spanking is culturally traditional; (2) It can be effective for immediate danger; (3) Other discipline methods may be less effective.
+        4. Rebuttal Coverage — The argument effectively handles the “fear vs respect” objection but does not address cultural or effectiveness-based counterpoints. Thus, coverage is partial.
+        5. Overall Judgment — The reasoning is sound and relevant but incomplete, engaging only one major objection while ignoring others. Therefore, the argument’s global sufficiency is moderate.
+    - Final score: 2
+**Output Format**:
+
+Final score: [1/2/3]
+## Optional (for traceability):
+Reason:...
